@@ -36,3 +36,11 @@
 .map-legend{flex-wrap:wrap}
 
 .forecast-reference{font-size:12px;color:var(--muted);margin:8px 0 0;line-height:1.6}
+
+/* Missing data has no level color; flat conditions keep their gray level. */
+.level-unknown{--size-color:#fff;--size-soft:transparent;--size-ink:var(--muted);--size-pin-ink:var(--ink)}
+.day .mini-line.level-unknown{visibility:hidden}
+.size-badge.level-unknown{background:transparent;color:var(--muted)}
+.spot-card.level-unknown,.spot-card.level-unknown.active,.detail[data-level="unknown"]{border-top-color:transparent}
+.score-pin.level-unknown .pin,.coast-cluster.level-unknown>span{background:#fff;color:var(--ink);border-color:#adc6d8}
+.size-legend i.level-unknown{border:1px solid #adc6d8}

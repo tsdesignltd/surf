@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-11-28T00:23:38.187Z",
+  "retrievedAt": "2026-11-30T05:08:07.468Z",
   "modelRunAt": "2026-11-26T09:00:00+09:00",
   "updateMode": "scheduled-browser",
   "spots": [
@@ -21,16 +21,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0,
           "max": 0
@@ -53,23 +43,33 @@
         {
           "date": "2026-12-04",
           "min": 0,
-          "max": 0
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 0.9,
-        "max": 1.2,
+        "date": "2026-11-30",
+        "min": 0,
+        "max": 0.3,
         "wind": {
           "source": "Surfline",
-          "direction": "北北東",
-          "relative": "オフショア",
-          "speedKph": 20,
-          "speedMps": 5.6,
-          "strength": "5.6 m/s"
+          "direction": "西南西",
+          "relative": "オンショア",
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "chojagasaki",
@@ -89,16 +89,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0,
           "max": 0
@@ -121,23 +111,33 @@
         {
           "date": "2026-12-04",
           "min": 0,
-          "max": 0
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 0.9,
-        "max": 1.2,
+        "date": "2026-11-30",
+        "min": 0,
+        "max": 0.3,
         "wind": {
           "source": "Surfline",
-          "direction": "北北東",
-          "relative": "オフショア",
-          "speedKph": 20,
-          "speedMps": 5.6,
-          "strength": "5.6 m/s"
+          "direction": "西南西",
+          "relative": "オンショア",
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "zushi",
@@ -153,31 +153,21 @@
       "surflineUrl": "https://www.surfline.com/surf-report/zushi-kaigan/640a7722606c452ee2bda456",
       "observation": null,
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z",
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z",
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 0.9,
-        "max": 1.2,
+        "date": "2026-11-30",
+        "min": 0,
+        "max": 0.3,
         "wind": {
           "source": "Surfline",
-          "direction": "北北東",
-          "relative": "オフショア",
-          "speedKph": 20,
-          "speedMps": 5.6,
-          "strength": "5.6 m/s"
+          "direction": "西南西",
+          "relative": "オンショア",
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
         }
       },
       "forecasts": [
-        {
-          "date": "2026-11-28",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 1.1
-        },
         {
           "date": "2026-11-30",
           "min": 0,
@@ -201,7 +191,17 @@
         {
           "date": "2026-12-04",
           "min": 0,
-          "max": 0
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "forecastAutoUpdate": true
@@ -220,31 +220,21 @@
       "surflineUrl": "https://www.surfline.com/surf-report/osaki/584204204e65fad6a7709760",
       "observation": null,
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z",
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z",
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 0.9,
-        "max": 1.2,
+        "date": "2026-11-30",
+        "min": 0,
+        "max": 0.3,
         "wind": {
           "source": "Surfline",
-          "direction": "北北東",
-          "relative": "サイド",
-          "speedKph": 20,
-          "speedMps": 5.6,
-          "strength": "5.6 m/s"
+          "direction": "西南西",
+          "relative": "オンショア",
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
         }
       },
       "forecasts": [
-        {
-          "date": "2026-11-28",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
         {
           "date": "2026-11-30",
           "min": 0,
@@ -258,7 +248,7 @@
         {
           "date": "2026-12-02",
           "min": 0,
-          "max": 0.3
+          "max": 0
         },
         {
           "date": "2026-12-03",
@@ -268,7 +258,17 @@
         {
           "date": "2026-12-04",
           "min": 0,
-          "max": 0
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "forecastAutoUpdate": true
@@ -662,16 +662,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.2,
-          "max": 1.5
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
           "date": "2026-11-30",
           "min": 0,
           "max": 0
@@ -695,22 +685,32 @@
           "date": "2026-12-04",
           "min": 0,
           "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.2,
-        "max": 1.5,
+        "date": "2026-11-30",
+        "min": 0,
+        "max": 0.3,
         "wind": {
           "source": "Surfline",
-          "direction": "北北東",
-          "relative": "オフショア",
-          "speedKph": 20,
-          "speedMps": 5.6,
-          "strength": "5.6 m/s"
+          "direction": "西南西",
+          "relative": "サイド",
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z",
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z",
       "forecastAutoUpdate": true
     },
     {
@@ -1523,16 +1523,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -1540,7 +1530,7 @@
         {
           "date": "2026-12-01",
           "min": 0.6,
-          "max": 1.1
+          "max": 0.9
         },
         {
           "date": "2026-12-02",
@@ -1554,24 +1544,34 @@
         },
         {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.6,
           "max": 0.9
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 1.1
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.6,
+        "max": 0.9,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 36,
-          "speedMps": 10,
-          "strength": "10 m/s"
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "onjuku",
@@ -1609,19 +1609,9 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.2,
-          "max": 2
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
-          "min": 0,
-          "max": 0.3
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-01",
@@ -1642,22 +1632,32 @@
           "date": "2026-12-04",
           "min": 0.3,
           "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 36,
-          "speedMps": 10,
-          "strength": "10 m/s"
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "onjuku-gyoko",
@@ -1696,19 +1696,9 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.2,
-          "max": 2
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
-          "min": 0,
-          "max": 0.3
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-01",
@@ -1729,22 +1719,32 @@
           "date": "2026-12-04",
           "min": 0.3,
           "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 36,
-          "speedMps": 10,
-          "strength": "10 m/s"
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "hebara",
@@ -1783,16 +1783,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -1804,34 +1794,44 @@
         },
         {
           "date": "2026-12-02",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-03",
           "min": 0.6,
           "max": 0.9
         },
         {
+          "date": "2026-12-03",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "サイド",
-          "speedKph": 36,
-          "speedMps": 10,
-          "strength": "10 m/s"
+          "direction": "南西",
+          "relative": "オフショア",
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "maruki",
@@ -1871,24 +1871,14 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
         },
         {
           "date": "2026-12-01",
-          "min": 0.9,
-          "max": 1.2
+          "min": 0.6,
+          "max": 1.1
         },
         {
           "date": "2026-12-02",
@@ -1897,29 +1887,39 @@
         },
         {
           "date": "2026-12-03",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.6,
           "max": 0.9
         },
         {
-          "date": "2026-12-04",
-          "min": 0.6,
-          "max": 0.9
+          "date": "2026-12-06",
+          "min": 0.9,
+          "max": 1.2
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 2.4,
-        "max": 3,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "オンショア",
-          "speedKph": 60,
-          "speedMps": 16.7,
-          "strength": "16.7 m/s"
+          "direction": "西南西",
+          "relative": "サイド",
+          "speedKph": 52,
+          "speedMps": 14.4,
+          "strength": "14.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "shirasuka",
@@ -1960,16 +1960,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -1981,8 +1971,8 @@
         },
         {
           "date": "2026-12-02",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-03",
@@ -1991,24 +1981,34 @@
         },
         {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.6,
           "max": 0.9
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.9,
+          "max": 1.2
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 2.4,
-        "max": 3,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "西南西",
           "relative": "サイド",
-          "speedKph": 38,
-          "speedMps": 10.6,
-          "strength": "10.6 m/s"
+          "speedKph": 35,
+          "speedMps": 9.7,
+          "strength": "9.7 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "hanakago",
@@ -2049,16 +2049,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -2070,8 +2060,8 @@
         },
         {
           "date": "2026-12-02",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-03",
@@ -2082,22 +2072,32 @@
           "date": "2026-12-04",
           "min": 0.6,
           "max": 0.9
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.6,
+          "max": 0.9
+        },
+        {
+          "date": "2026-12-06",
+          "min": 1.2,
+          "max": 1.5
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 2.4,
-        "max": 3,
+        "date": "2026-11-30",
+        "min": 0.6,
+        "max": 0.9,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "西南西",
           "relative": "サイド",
-          "speedKph": 38,
-          "speedMps": 10.6,
-          "strength": "10.6 m/s"
+          "speedKph": 35,
+          "speedMps": 9.7,
+          "strength": "9.7 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "chitose",
@@ -2136,16 +2136,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 1.2,
-          "max": 1.8
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -2157,8 +2147,8 @@
         },
         {
           "date": "2026-12-02",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-03",
@@ -2169,22 +2159,32 @@
           "date": "2026-12-04",
           "min": 0.6,
           "max": 0.9
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.9,
+          "max": 1.4
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.6,
+        "max": 0.9,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "サイド",
-          "speedKph": 38,
-          "speedMps": 10.6,
-          "strength": "10.6 m/s"
+          "direction": "西南西",
+          "relative": "オフショア",
+          "speedKph": 35,
+          "speedMps": 9.7,
+          "strength": "9.7 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "chikura",
@@ -2223,29 +2223,19 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
         },
         {
           "date": "2026-12-01",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-02",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-03",
@@ -2256,22 +2246,32 @@
           "date": "2026-12-04",
           "min": 0.6,
           "max": 0.9
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "サイド",
-          "speedKph": 38,
-          "speedMps": 10.6,
-          "strength": "10.6 m/s"
+          "direction": "西南西",
+          "relative": "オフショア",
+          "speedKph": 35,
+          "speedMps": 9.7,
+          "strength": "9.7 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "heisaura",
@@ -2310,24 +2310,14 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
           "date": "2026-11-30",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-01",
           "min": 1.2,
-          "max": 1.5
+          "max": 1.8
         },
         {
           "date": "2026-12-02",
@@ -2343,22 +2333,32 @@
           "date": "2026-12-04",
           "min": 0.3,
           "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-06",
+          "min": 1.2,
+          "max": 2
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.9,
+        "max": 1.4,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 50,
-          "speedMps": 13.9,
-          "strength": "13.9 m/s"
+          "speedKph": 51,
+          "speedMps": 14.2,
+          "strength": "14.2 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "ohara",
@@ -2396,16 +2396,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -2418,7 +2408,7 @@
         {
           "date": "2026-12-02",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
           "date": "2026-12-03",
@@ -2427,24 +2417,34 @@
         },
         {
           "date": "2026-12-04",
+          "min": 0.9,
+          "max": 1.4
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.6,
-          "max": 1.1
+          "max": 0.9
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "西南西",
           "relative": "オフショア",
-          "speedKph": 63,
-          "speedMps": 17.5,
-          "strength": "17.5 m/s"
+          "speedKph": 41,
+          "speedMps": 11.4,
+          "strength": "11.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "isumi",
@@ -2482,55 +2482,55 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
         },
         {
           "date": "2026-12-01",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-02",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-02",
           "min": 0.6,
           "max": 0.9
         },
         {
+          "date": "2026-12-03",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
           "date": "2026-12-04",
+          "min": 0.9,
+          "max": 1.2
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "サイド",
-          "speedKph": 63,
-          "speedMps": 17.5,
-          "strength": "17.5 m/s"
+          "direction": "西南西",
+          "relative": "オフショア",
+          "speedKph": 41,
+          "speedMps": 11.4,
+          "strength": "11.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "taito",
@@ -2570,16 +2570,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.2,
-          "max": 1.5
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -2592,7 +2582,7 @@
         {
           "date": "2026-12-02",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
           "date": "2026-12-03",
@@ -2601,24 +2591,34 @@
         },
         {
           "date": "2026-12-04",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.3,
+          "max": 0.6
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.2,
-        "max": 1.8,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "サイド",
-          "speedKph": 63,
-          "speedMps": 17.5,
-          "strength": "17.5 m/s"
+          "direction": "西南西",
+          "relative": "オフショア",
+          "speedKph": 41,
+          "speedMps": 11.4,
+          "strength": "11.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "shidashita",
@@ -2659,16 +2659,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.2,
-          "max": 1.5
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -2681,7 +2671,7 @@
         {
           "date": "2026-12-02",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
           "date": "2026-12-03",
@@ -2690,14 +2680,24 @@
         },
         {
           "date": "2026-12-04",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.3,
+          "max": 0.6
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.2,
-        "max": 1.5,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
           "direction": "西南西",
@@ -2707,7 +2707,7 @@
           "strength": "4.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "torami",
@@ -2748,16 +2748,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -2775,28 +2765,38 @@
         {
           "date": "2026-12-03",
           "min": 0.6,
-          "max": 1.1
+          "max": 0.9
         },
         {
           "date": "2026-12-04",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.3,
+          "max": 0.6
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.2,
-        "max": 2,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "サイド",
-          "speedKph": 63,
-          "speedMps": 17.5,
-          "strength": "17.5 m/s"
+          "direction": "西南西",
+          "relative": "オフショア",
+          "speedKph": 41,
+          "speedMps": 11.4,
+          "strength": "11.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "sunrise",
@@ -2837,29 +2837,19 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.2,
-          "max": 2
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
         },
         {
           "date": "2026-12-01",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-02",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
           "date": "2026-12-03",
@@ -2870,22 +2860,32 @@
           "date": "2026-12-04",
           "min": 0.6,
           "max": 1.1
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.3,
+          "max": 0.6
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.2,
-        "max": 2,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "西南西",
           "relative": "オフショア",
-          "speedKph": 63,
-          "speedMps": 17.5,
-          "strength": "17.5 m/s"
+          "speedKph": 41,
+          "speedMps": 11.4,
+          "strength": "11.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "ichinomiya",
@@ -2927,16 +2927,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -2959,23 +2949,33 @@
         {
           "date": "2026-12-04",
           "min": 0.6,
-          "max": 1.1
+          "max": 0.9
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.3,
+          "max": 0.6
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.5,
-        "max": 2.1,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 46,
-          "speedMps": 12.8,
-          "strength": "12.8 m/s"
+          "speedKph": 23,
+          "speedMps": 6.4,
+          "strength": "6.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "shirako",
@@ -3014,16 +3014,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -3035,34 +3025,44 @@
         },
         {
           "date": "2026-12-02",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-03",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-04",
           "min": 0.3,
           "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "サイド",
-          "speedKph": 46,
-          "speedMps": 12.8,
-          "strength": "12.8 m/s"
+          "direction": "南西",
+          "relative": "オフショア",
+          "speedKph": 23,
+          "speedMps": 6.4,
+          "strength": "6.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "katagai-gyoko",
@@ -3102,16 +3102,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.4
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -3133,24 +3123,34 @@
         },
         {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "サイド",
-          "speedKph": 46,
-          "speedMps": 12.8,
-          "strength": "12.8 m/s"
+          "speedKph": 23,
+          "speedMps": 6.4,
+          "strength": "6.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "katagai-shintei",
@@ -3190,24 +3190,14 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 2.4,
-          "max": 3
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.4
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
         },
         {
           "date": "2026-12-01",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-02",
@@ -3223,22 +3213,32 @@
           "date": "2026-12-04",
           "min": 0.6,
           "max": 0.9
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 1.1
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "サイド",
-          "speedKph": 46,
-          "speedMps": 12.8,
-          "strength": "12.8 m/s"
+          "speedKph": 23,
+          "speedMps": 6.4,
+          "strength": "6.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "sakuda",
@@ -3278,16 +3278,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.4
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -3309,24 +3299,34 @@
         },
         {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.6,
           "max": 0.9
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 1.1
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "サイド",
-          "speedKph": 46,
-          "speedMps": 12.8,
-          "strength": "12.8 m/s"
+          "speedKph": 23,
+          "speedMps": 6.4,
+          "strength": "6.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "yoshizaki",
@@ -3364,16 +3364,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 1.2,
-          "max": 1.5
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -3397,22 +3387,32 @@
           "date": "2026-12-04",
           "min": 0.3,
           "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.9,
+          "max": 1.4
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 2.4,
-        "max": 3,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "西北西",
-          "relative": "オフショア",
-          "speedKph": 6,
-          "speedMps": 1.7,
-          "strength": "1.7 m/s"
+          "direction": "西南西",
+          "relative": "サイド",
+          "speedKph": 14,
+          "speedMps": 3.9,
+          "strength": "3.9 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "shiina",
@@ -3452,24 +3452,14 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.4
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
         },
         {
           "date": "2026-12-01",
-          "min": 1.2,
-          "max": 1.5
+          "min": 0.9,
+          "max": 1.4
         },
         {
           "date": "2026-12-02",
@@ -3485,22 +3475,32 @@
           "date": "2026-12-04",
           "min": 0.3,
           "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.9,
+          "max": 1.4
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.8,
-        "max": 2.4,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "オンショア",
-          "speedKph": 31,
-          "speedMps": 8.6,
-          "strength": "8.6 m/s"
+          "direction": "南西",
+          "relative": "サイド",
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "hasaki",
@@ -3539,16 +3539,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 0,
-          "max": 0.3
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0,
-          "max": 0.3
-        },
-        {
           "date": "2026-11-30",
           "min": 0,
           "max": 0
@@ -3566,28 +3556,38 @@
         {
           "date": "2026-12-03",
           "min": 0,
-          "max": 0.3
+          "max": 0
         },
         {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
           "min": 0,
-          "max": 0.3
+          "max": 0
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0,
+          "max": 0
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "min": 0,
-        "max": 0.3,
+        "max": 0,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 31,
-          "speedMps": 8.6,
-          "strength": "8.6 m/s"
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "hasaki-kanekyu",
@@ -3626,16 +3626,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 0,
-          "max": 0.3
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0,
-          "max": 0.3
-        },
-        {
           "date": "2026-11-30",
           "min": 0,
           "max": 0
@@ -3653,28 +3643,38 @@
         {
           "date": "2026-12-03",
           "min": 0,
-          "max": 0.3
+          "max": 0
         },
         {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
           "min": 0,
-          "max": 0.3
+          "max": 0
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0,
+          "max": 0
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "min": 0,
-        "max": 0.3,
+        "max": 0,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 31,
-          "speedMps": 8.6,
-          "strength": "8.6 m/s"
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "iioka",
@@ -3712,16 +3712,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -3738,29 +3728,39 @@
         },
         {
           "date": "2026-12-03",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.5,
-        "max": 2.1,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 31,
-          "speedMps": 8.6,
-          "strength": "8.6 m/s"
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "iioka-mansion",
@@ -3798,16 +3798,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -3824,29 +3814,39 @@
         },
         {
           "date": "2026-12-03",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 0.9
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 1.5,
-        "max": 2.1,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
+          "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 31,
-          "speedMps": 8.6,
-          "strength": "8.6 m/s"
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     },
     {
       "id": "choshi",
@@ -3865,16 +3865,6 @@
       "modelRunAt": null,
       "forecasts": [
         {
-          "date": "2026-11-28",
-          "min": 1.8,
-          "max": 2.4
-        },
-        {
-          "date": "2026-11-29",
-          "min": 1.2,
-          "max": 1.5
-        },
-        {
           "date": "2026-11-30",
           "min": 0.3,
           "max": 0.6
@@ -3898,22 +3888,32 @@
           "date": "2026-12-04",
           "min": 0.3,
           "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.9,
+          "max": 1.4
         }
       ],
       "currentForecast": {
-        "date": "2026-11-28",
-        "min": 2.4,
-        "max": 3,
+        "date": "2026-11-30",
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "オンショア",
-          "speedKph": 31,
-          "speedMps": 8.6,
-          "strength": "8.6 m/s"
+          "direction": "南西",
+          "relative": "サイド",
+          "speedKph": 21,
+          "speedMps": 5.8,
+          "strength": "5.8 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-11-28T00:23:38.187Z"
+      "forecastRetrievedAt": "2026-11-30T05:08:07.468Z"
     }
   ],
   "automation": {

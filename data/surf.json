@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-02T00:18:45.110Z",
+  "retrievedAt": "2026-12-02T13:50:34.161720+00:00",
   "modelRunAt": "2026-11-26T09:00:00+09:00",
   "updateMode": "scheduled-browser",
   "spots": [
@@ -283,10 +283,10 @@
       "bcmUrl": "https://m.bc01.com/wave/5/211",
       "surflineUrl": "https://www.surfline.com/surf-report/zaimokuza/584204204e65fad6a7709763",
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:00:00+09:00",
-        "score": 20,
-        "size": "スネ～ヒザたまのsetモモ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T13:10:00+09:00",
+        "score": 15,
+        "size": "スネ～ヒザ",
         "wind": {
           "relative": "オフショア",
           "strength": "中",
@@ -345,14 +345,14 @@
       "bcmUrl": "https://m.bc01.com/wave/5/56",
       "surflineUrl": "https://www.surfline.com/surf-report/yuigahama/584204204e65fad6a7709764",
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:55:00+09:00",
-        "score": 20,
-        "size": "ヒザsetモモ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:00:00+09:00",
+        "score": 15,
+        "size": "スネsetヒザ",
         "wind": {
           "relative": "オフショア",
           "strength": "中",
-          "direction": "北北東",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -407,14 +407,14 @@
       "bcmUrl": "https://m.bc01.com/wave/5/55",
       "surflineUrl": "https://www.surfline.com/surf-report/shichirigahama/584204204e65fad6a7709767",
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:15:00+09:00",
-        "score": 15,
-        "size": "setモモたまにコシ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:35:00+09:00",
+        "score": 20,
+        "size": "setモモ",
         "wind": {
           "relative": "オフショア",
-          "strength": "中",
-          "direction": "北",
+          "strength": "弱",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -469,14 +469,14 @@
       "bcmUrl": "https://m.bc01.com/wave/5/1070",
       "surflineUrl": "https://www.surfline.com/surf-report/roa/584204204e65fad6a7709769",
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:20:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T13:20:00+09:00",
         "score": 5,
-        "size": "setモモ",
+        "size": "ヒザ～モモ(ウネリ)",
         "wind": {
           "relative": "オフショア",
           "strength": "中",
-          "direction": "北",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -531,14 +531,14 @@
       "bcmUrl": "https://m.bc01.com/wave/5/1071",
       "surflineUrl": "https://www.surfline.com/surf-report/minegahara/584204204e65fad6a770976a",
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:35:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T13:25:00+09:00",
         "score": 5,
-        "size": "ヒザ～モモたまのsetコシ",
+        "size": "ヒザたまのsetモモ",
         "wind": {
           "relative": "オフショア",
-          "strength": "やや強",
-          "direction": "北",
+          "strength": "中",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -593,14 +593,14 @@
       "bcmUrl": "https://m.bc01.com/wave/5/58",
       "surflineUrl": "https://www.surfline.com/surf-report/kamakomae/584204204e65fad6a770976c",
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:40:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:40:00+09:00",
         "score": 10,
-        "size": "ヒザ～モモたまのsetコシ",
+        "size": "ヒザsetモモ",
         "wind": {
           "relative": "オフショア",
-          "strength": "やや強",
-          "direction": "北",
+          "strength": "弱",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -732,14 +732,14 @@
         "16:40"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T06:15:00+09:00",
-        "score": 15,
-        "size": "スネsetヒザ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:40:00+09:00",
+        "score": 10,
+        "size": "スネたまのsetヒザ",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "やや強",
-          "direction": "南南東",
+          "relative": "オフショア",
+          "strength": "弱",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -807,14 +807,14 @@
         "20:30"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:15:00+09:00",
-        "score": 20,
-        "size": "ヒザsetモモたまにコシ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T20:35:00+09:00",
+        "score": 25,
+        "size": "ヒザ～モモ（夜チェック）",
         "wind": {
           "relative": "オフショア",
-          "strength": "中",
-          "direction": "北",
+          "strength": "弱",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -881,13 +881,13 @@
         "20:40"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:25:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T21:00:00+09:00",
         "score": 20,
-        "size": "ヒザsetモモたまにコシ",
+        "size": "ヒザ～モモ（夜チェック）",
         "wind": {
           "relative": "オフショア",
-          "strength": "やや強",
+          "strength": "弱",
           "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
@@ -953,14 +953,14 @@
         "15:40"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:15:00+09:00",
-        "score": 15,
-        "size": "モモたまのsetコシ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:20:00+09:00",
+        "score": 20,
+        "size": "ヒザsetモモたまにコシ",
         "wind": {
-          "relative": "オフショア",
-          "strength": "中",
-          "direction": "北",
+          "relative": "サイドオフ",
+          "strength": "弱",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1026,13 +1026,13 @@
         "17:30"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:35:00+09:00",
-        "score": 20,
-        "size": "ヒザ～モモ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T17:25:00+09:00",
+        "score": 15,
+        "size": "スネsetヒザ",
         "wind": {
           "relative": "サイドオフ",
-          "strength": "中",
+          "strength": "弱",
           "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
@@ -1095,14 +1095,14 @@
         "14:50"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T06:30:00+09:00",
-        "score": 15,
-        "size": "ヒザsetモモ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T14:10:00+09:00",
+        "score": 10,
+        "size": "setヒザたまにモモ",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "中",
-          "direction": "南南東",
+          "relative": "サイドオフ",
+          "strength": "弱",
+          "direction": "東北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1168,14 +1168,14 @@
         "16:35"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:30:00+09:00",
-        "score": 15,
-        "size": "モモたまのsetコシ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:55:00+09:00",
+        "score": 20,
+        "size": "setモモたまにコシ",
         "wind": {
-          "relative": "オフショア",
-          "strength": "やや強",
-          "direction": "北北東",
+          "relative": "サイドオフ",
+          "strength": "弱",
+          "direction": "東北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1237,10 +1237,10 @@
         "14:00"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:45:00+09:00",
-        "score": 10,
-        "size": "モモたまのsetコシ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T13:35:00+09:00",
+        "score": 20,
+        "size": "setモモ",
         "wind": {
           "relative": "サイドオフ",
           "strength": "中",
@@ -1310,14 +1310,14 @@
         "17:00"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:45:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:10:00+09:00",
         "score": 15,
-        "size": "モモたまのsetコシ",
+        "size": "ヒザsetモモ",
         "wind": {
-          "relative": "サイドオフ",
-          "strength": "中",
-          "direction": "北北東",
+          "relative": "サイド",
+          "strength": "微",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1380,14 +1380,14 @@
         "14:00"
       ],
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T06:50:00+09:00",
-        "score": 15,
-        "size": "setモモ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T13:45:00+09:00",
+        "score": 20,
+        "size": "ヒザ",
         "wind": {
-          "relative": "サイドオン",
+          "relative": "サイドオフ",
           "strength": "中",
-          "direction": "東",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1508,14 +1508,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/onjuku-iwawada/584204204e65fad6a77090df",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T06:55:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T14:50:00+09:00",
         "score": 20,
-        "size": "モモ～コシ",
+        "size": "ヒザ～モモsetコシ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "やや強",
-          "direction": "南南西",
+          "relative": "オフショア",
+          "strength": "中",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1594,14 +1594,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/onjuku/584204204e65fad6a7709743",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T06:25:00+09:00",
-        "score": 15,
-        "size": "コシ～ハラsetムネ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T14:45:00+09:00",
+        "score": 25,
+        "size": "モモ～コシたまのsetハラ",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "やや強",
-          "direction": "南南西",
+          "relative": "サイドオフ",
+          "strength": "中",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1681,14 +1681,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/onjuku/584204204e65fad6a7709743",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:35:00+09:00",
-        "score": 15,
-        "size": "ハラ～ムネsetカタ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T14:40:00+09:00",
+        "score": 25,
+        "size": "モモsetコシたまにハラ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "強",
-          "direction": "南",
+          "relative": "サイドオフ",
+          "strength": "中",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1768,14 +1768,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/hebara/5842041f4e65fad6a7708d98",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:15:00+09:00",
-        "score": 15,
-        "size": "ハラ～ムネ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:40:00+09:00",
+        "score": 25,
+        "size": "コシsetハラ",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "やや強",
-          "direction": "南",
+          "relative": "サイドオフ",
+          "strength": "中",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1856,14 +1856,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/maruki/584204204e65fad6a770974a",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:20:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:50:00+09:00",
         "score": 20,
-        "size": "ハラ～ムネ",
+        "size": "ハラsetムネ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "やや強",
-          "direction": "南東",
+          "relative": "オフショア",
+          "strength": "弱",
+          "direction": "北北西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1945,14 +1945,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/shirasuka/584204204e65fad6a7709756",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:10:00+09:00",
-        "score": 20,
-        "size": "ハラ～ムネ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:20:00+09:00",
+        "score": 35,
+        "size": "ハラ～ムネsetカタ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "やや強",
-          "direction": "南東",
+          "relative": "サイド",
+          "strength": "中",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2034,14 +2034,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/hanakagomae/584204204e65fad6a7709755",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:30:00+09:00",
-        "score": 20,
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:35:00+09:00",
+        "score": 25,
         "size": "ハラ～ムネ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "やや強",
-          "direction": "南東",
+          "relative": "サイド",
+          "strength": "中",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2121,14 +2121,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/chitose/584204204e65fad6a7709758",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:35:00+09:00",
-        "score": 10,
-        "size": "コシ～ハラ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:00:00+09:00",
+        "score": 20,
+        "size": "ハラ～ムネ",
         "wind": {
           "relative": "サイドオン",
           "strength": "やや強",
-          "direction": "南東",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2208,14 +2208,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/chikura/584204204e65fad6a770975a",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:45:00+09:00",
-        "score": 15,
-        "size": "モモsetコシたまにハラ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:05:00+09:00",
+        "score": 20,
+        "size": "コシ～ハラたまのsetムネ",
         "wind": {
-          "relative": "サイドオン",
+          "relative": "オンショア",
           "strength": "やや強",
-          "direction": "東南東",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2295,14 +2295,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/heisaura/617b177e84de336c44a2d7e6",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T06:35:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:00:00+09:00",
         "score": 20,
-        "size": "モモ～コシ",
+        "size": "ヒザ～モモ",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "やや強",
-          "direction": "南東",
+          "relative": "オフショア",
+          "strength": "弱",
+          "direction": "北",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2381,14 +2381,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/ohara/584204204e65fad6a7709740",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:30:00+09:00",
-        "score": 20,
-        "size": "ヒザ～モモ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T13:40:00+09:00",
+        "score": 15,
+        "size": "モモ～コシ",
         "wind": {
-          "relative": "サイド",
-          "strength": "強",
-          "direction": "南東",
+          "relative": "オンショア",
+          "strength": "やや強",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2467,14 +2467,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/isumi/584204204e65fad6a770973b",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:20:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T13:35:00+09:00",
         "score": 20,
-        "size": "ムネ～頭",
+        "size": "モモ～コシたまのsetハラ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "強",
-          "direction": "南東",
+          "relative": "サイドオン",
+          "strength": "やや強",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2555,14 +2555,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/taito-beach/584204204e65fad6a77090dd",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:40:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T14:50:00+09:00",
         "score": 15,
-        "size": "setヒザたまにモモ",
+        "size": "コシ～ハラ",
         "wind": {
-          "relative": "サイド",
-          "strength": "強",
-          "direction": "南東",
+          "relative": "オンショア",
+          "strength": "やや強",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2644,14 +2644,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/shidashita-beach/5842041f4e65fad6a7708dae",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:30:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T17:15:00+09:00",
         "score": null,
-        "size": "ハラ～ムネたまのsetカタ（コンテスト/規制予定）",
+        "size": "ハラ～ムネ（日没後チェック）",
         "wind": {
-          "relative": "サイド",
+          "relative": "サイドオン",
           "strength": "やや強",
-          "direction": "南南東",
+          "direction": "北北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2733,14 +2733,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/torami/584204204e65fad6a7709738",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:10:00+09:00",
-        "score": 25,
-        "size": "コシ～ムネ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:50:00+09:00",
+        "score": 15,
+        "size": "ハラ～ムネ",
         "wind": {
-          "relative": "サイド",
-          "strength": "やや強",
-          "direction": "南南東",
+          "relative": "オンショア",
+          "strength": "強",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2822,14 +2822,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/sunrise/584204204e65fad6a7709737",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:50:00+09:00",
-        "score": 25,
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:35:00+09:00",
+        "score": 15,
         "size": "ハラ～ムネ",
         "wind": {
           "relative": "サイドオン",
-          "strength": "強",
-          "direction": "南南東",
+          "strength": "やや強",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2912,14 +2912,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/ichinomiya/584204204e65fad6a7709736",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:30:00+09:00",
-        "score": 25,
-        "size": "ハラ～ムネたまのsetカタ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T19:05:00+09:00",
+        "score": null,
+        "size": "コシ～ハラたまのsetムネ（日没後チェック）",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "やや強",
-          "direction": "南南東",
+          "relative": "オフショア",
+          "strength": "弱",
+          "direction": "西北西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2999,14 +2999,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/shirako/584204204e65fad6a7709735",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:45:00+09:00",
-        "score": 20,
-        "size": "ハラ～ムネsetカタ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:55:00+09:00",
+        "score": 15,
+        "size": "コシ～ムネ",
         "wind": {
-          "relative": "オンショア",
+          "relative": "サイドオン",
           "strength": "やや強",
-          "direction": "南東",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3087,14 +3087,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/katagai-gyokou/584204204e65fad6a7709732",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:45:00+09:00",
-        "score": 25,
-        "size": "コシ～ハラたまにムネ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:20:00+09:00",
+        "score": 20,
+        "size": "ヒザsetモモ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "強",
-          "direction": "南東",
+          "relative": "サイドオン",
+          "strength": "やや強",
+          "direction": "東北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3175,14 +3175,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/katagai-shintei/584204204e65fad6a7709731",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:55:00+09:00",
-        "score": 5,
-        "size": "ハラ～カタ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:30:00+09:00",
+        "score": null,
+        "size": "コシ～ムネ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "強烈",
-          "direction": "南東",
+          "relative": "サイドオン",
+          "strength": "やや強",
+          "direction": "東北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3263,14 +3263,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/sakuta/584204204e65fad6a7709730",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:25:00+09:00",
-        "score": 20,
-        "size": "ハラ～カタ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:10:00+09:00",
+        "score": 15,
+        "size": "コシ～ムネ",
         "wind": {
-          "relative": "オンショア",
+          "relative": "サイドオン",
           "strength": "やや強",
-          "direction": "南東",
+          "direction": "東北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3349,14 +3349,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/yoshizakihama/584204204e65fad6a770972f",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T06:20:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:30:00+09:00",
         "score": 20,
-        "size": "ハラ～ムネたまのsetカタ",
+        "size": "モモ～コシsetハラ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "やや強",
-          "direction": "南東",
+          "relative": "サイド",
+          "strength": "弱",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3437,14 +3437,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/shiinauchi/584204204e65fad6a77090da",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T07:45:00+09:00",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:35:00+09:00",
         "score": 20,
-        "size": "ハラ～ムネ",
+        "size": "モモ～コシ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "やや強",
-          "direction": "南東",
+          "relative": "サイドオフ",
+          "strength": "弱",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3524,14 +3524,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/hasaki/584204204e65fad6a7709724",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:05:00+09:00",
-        "score": 20,
-        "size": "モモ～コシsetハラ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:05:00+09:00",
+        "score": 10,
+        "size": "スネ～ヒザ",
         "wind": {
-          "relative": "サイドオフ",
+          "relative": "オンショア",
           "strength": "やや強",
-          "direction": "南南東",
+          "direction": "東北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3611,14 +3611,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/hasaki/584204204e65fad6a7709724",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:10:00+09:00",
-        "score": 20,
-        "size": "モモ～コシsetハラ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T16:05:00+09:00",
+        "score": 10,
+        "size": "ヒザたまのsetモモ",
         "wind": {
-          "relative": "サイドオフ",
+          "relative": "オンショア",
           "strength": "やや強",
-          "direction": "南南東",
+          "direction": "東北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3697,14 +3697,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/iiokasomae/584204204e65fad6a770972a",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T09:00:00+09:00",
-        "score": 15,
-        "size": "コシたまのsetハラ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:50:00+09:00",
+        "score": 25,
+        "size": "モモたまのsetコシ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "強烈",
-          "direction": "南南西",
+          "relative": "サイドオフ",
+          "strength": "弱",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3783,14 +3783,14 @@
       "surflineUrl": "https://www.surfline.com/surf-report/iiokasomae/584204204e65fad6a770972a",
       "forecastAutoUpdate": true,
       "observation": {
-        "date": "2026-11-28",
-        "updatedAt": "2026-11-28T08:55:00+09:00",
-        "score": 15,
-        "size": "コシたまのsetハラ",
+        "date": "2026-12-02",
+        "updatedAt": "2026-12-02T15:50:00+09:00",
+        "score": 20,
+        "size": "ヒザ～モモ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "強烈",
-          "direction": "南南西",
+          "relative": "サイドオフ",
+          "strength": "弱",
+          "direction": "北東",
           "speedMps": null,
           "source": "BCM"
         }

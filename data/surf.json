@@ -333,7 +333,8 @@
         }
       ],
       "region": "鎌倉",
-      "bcmArea": 5
+      "bcmArea": 5,
+      "forecastAutoUpdate": true
     },
     {
       "id": "yuigahama",
@@ -395,7 +396,8 @@
         }
       ],
       "region": "鎌倉",
-      "bcmArea": 5
+      "bcmArea": 5,
+      "forecastAutoUpdate": true
     },
     {
       "id": "shichirigahama",
@@ -457,7 +459,8 @@
         }
       ],
       "region": "鎌倉",
-      "bcmArea": 5
+      "bcmArea": 5,
+      "forecastAutoUpdate": true
     },
     {
       "id": "roa",
@@ -519,7 +522,8 @@
         }
       ],
       "region": "鎌倉",
-      "bcmArea": 5
+      "bcmArea": 5,
+      "forecastAutoUpdate": true
     },
     {
       "id": "minegahara",
@@ -581,7 +585,8 @@
         }
       ],
       "region": "鎌倉",
-      "bcmArea": 5
+      "bcmArea": 5,
+      "forecastAutoUpdate": true
     },
     {
       "id": "kamakomae",
@@ -643,7 +648,8 @@
         }
       ],
       "region": "鎌倉",
-      "bcmArea": 5
+      "bcmArea": 5,
+      "forecastAutoUpdate": true
     },
     {
       "id": "koshigoe",
@@ -782,7 +788,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "kugenuma",
@@ -857,7 +864,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "tsujido",
@@ -931,7 +939,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "chisan",
@@ -1003,7 +1012,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "park",
@@ -1076,7 +1086,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "southern",
@@ -1145,7 +1156,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "namakon",
@@ -1218,7 +1230,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "isoko",
@@ -1287,7 +1300,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "oiso",
@@ -1360,7 +1374,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "genji",
@@ -1430,7 +1445,8 @@
           "min": 0,
           "max": 0.3
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "odawara",
@@ -1484,7 +1500,8 @@
           "min": 0.3,
           "max": 0.6
         }
-      ]
+      ],
+      "forecastAutoUpdate": true
     },
     {
       "id": "onjuku-iwawada",

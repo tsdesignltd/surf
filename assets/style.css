@@ -44,3 +44,5 @@
 .spot-card.level-unknown,.spot-card.level-unknown.active,.detail[data-level="unknown"]{border-top-color:transparent}
 .score-pin.level-unknown .pin,.coast-cluster.level-unknown>span{background:#fff;color:var(--ink);border-color:#adc6d8}
 .size-legend i.level-unknown{border:1px solid #adc6d8}
+
+.update-button{background:#477fa8;color:#fff;border-color:#477fa8;white-space:nowrap}.update-button:disabled{opacity:.65}.update-status{font-size:13px;line-height:1.7;padding:10px 14px;background:#e0effb;border-radius:8px;margin:0 0 14px}.source-buttons{flex-wrap:wrap}.pin-wind{position:absolute;top:38px;left:50%;transform:translateX(-50%);min-width:38px;white-space:nowrap;text-align:center;background:#fff;color:#234e70;border:1px solid #a9cbe2;border-radius:4px;padding:2px 5px;font-size:10px;font-weight:600;line-height:14px;box-shadow:0 1px 4px #234e7022}.map-wind-key{font-size:11px;color:var(--ink)}@media(max-width:760px){.source-buttons{justify-content:flex-end}.update-button{width:100%;order:3}}

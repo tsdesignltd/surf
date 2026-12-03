@@ -1,0 +1,33 @@
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {execFile} from 'node:child_process';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const statePath=process.env.SURF_UPDATE_STATE||path.join(root,'.local/manual-update-status.json');
+const port=Number(process.env.SURF_UPDATE_PORT||8766),origin='https://tsdesignltd.github.io';
+const thread='01a21783-3f77-7281-937d-fac7841ef3f6';
+const cli=process.env.SURF_CODEX_CLI||'/Applications/Codex.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex';
+function state(){try{return JSON.parse(fs.readFileSync(statePath,'utf8'));}catch{return {status:'idle'};}}
+function save(value){fs.mkdirSync(path.dirname(statePath),{recursive:true});fs.writeFileSync(statePath,JSON.stringify(value));}
+const prompt=`サーフサイトの「情報取得を開始」ボタンからの依頼です。定時更新と同じ全対象（data/surf.jsonのBCM対象全地点とforecastAutoUpdate:true全地点）を今から取得し、検証・commit/push・GitHub Pages配信の一致確認まで実施してください。この会話の定時更新指示とscripts/update-bcm.mjs / update-surfline.mjsに従い、当日情報を原典から確認し、サンプル・前日・未確認値は取り込まないでください。ログインが必要ならユーザーに知らせてください。まず .local/manual-update-status.json を status:"running", startedAt:実際のISO日時 に更新。終了時は status:"complete" または "failed", finishedAt:実際のISO日時, message:日本語の短い結果 を同ファイルに保存してください。公開完了の確認前にcompleteにしないこと。定時更新の時刻設定は変更しないでください。`;
+const server=http.createServer((req,res)=>{
+ const allowed=req.headers.origin===origin||req.headers.origin==='http://localhost:8080';
+ if(![`127.0.0.1:${port}`,`localhost:${port}`].includes(req.headers.host)||!allowed){res.writeHead(403);res.end();return;}
+ const headers={'Access-Control-Allow-Origin':req.headers.origin,'Vary':'Origin','Content-Type':'application/json','Cache-Control':'no-store','Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Access-Control-Allow-Private-Network':'true'};
+ const reply=(code,value)=>{res.writeHead(code,headers);res.end(JSON.stringify(value));};
+ if(req.method==='OPTIONS'){res.writeHead(204,headers);res.end();return;}
+ if(req.url==='/status'&&req.method==='GET'){reply(200,state());return;}
+ if(req.url!=='/start'||req.method!=='POST'){reply(404,{error:'Not found'});return;}
+ if(req.headers['content-type']!=='application/json'){reply(415,{error:'JSON required'});return;}
+ const previous=state();
+ if(['queued','running'].includes(previous.status)&&Date.now()-Date.parse(previous.startedAt)<1800000){reply(200,previous);return;}
+ const next={status:'queued',startedAt:new Date().toISOString(),message:'取得依頼を送信しています。'};save(next);
+ execFile(cli,['queue','--thread',thread,'--message',prompt,'--resume'],{cwd:root,timeout:20000,maxBuffer:262144},(error,stdout,stderr)=>{
+  if(error){save({...next,status:'failed',message:'Codexへの取得依頼に失敗しました。Codexを起動して再試行してください。'});reply(503,state());return;}
+  // Queue acceptance is distinct from the agent actually starting the work.
+  if(state().status==='queued')save({...next,message:'Codexに取得を依頼しました。開始を待っています。'});
+  reply(202,state());
+ });
+});
+server.listen(port,'127.0.0.1',()=>console.log(`Manual update receiver: http://127.0.0.1:${port}`));

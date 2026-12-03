@@ -6,3 +6,5 @@ node_modules/
 *.har
 *cookie*
 *session*.json
+
+.local/

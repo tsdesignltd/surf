@@ -12,9 +12,10 @@ function state(){try{return JSON.parse(fs.readFileSync(statePath,'utf8'));}catch
 function save(value){fs.mkdirSync(path.dirname(statePath),{recursive:true});fs.writeFileSync(statePath,JSON.stringify(value));}
 const prompt=`サーフサイトの「情報取得を開始」ボタンからの依頼です。定時更新と同じ全対象（data/surf.jsonのBCM対象全地点とforecastAutoUpdate:true全地点）を今から取得し、検証・commit/push・GitHub Pages配信の一致確認まで実施してください。この会話の定時更新指示とscripts/update-bcm.mjs / update-surfline.mjsに従い、当日情報を原典から確認し、サンプル・前日・未確認値は取り込まないでください。ログインが必要ならユーザーに知らせてください。まず .local/manual-update-status.json を status:"running", startedAt:実際のISO日時 に更新。終了時は status:"complete" または "failed", finishedAt:実際のISO日時, message:日本語の短い結果 を同ファイルに保存してください。公開完了の確認前にcompleteにしないこと。定時更新の時刻設定は変更しないでください。`;
 const server=http.createServer((req,res)=>{
- const allowed=req.headers.origin===origin||req.headers.origin==='http://localhost:8080';
- if(![`127.0.0.1:${port}`,`localhost:${port}`].includes(req.headers.host)||!allowed){res.writeHead(403);res.end();return;}
- const headers={'Access-Control-Allow-Origin':req.headers.origin,'Vary':'Origin','Content-Type':'application/json','Cache-Control':'no-store','Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Access-Control-Allow-Private-Network':'true'};
+ if(req.method==='GET'&&req.url==='/panel'&&[`127.0.0.1:${port}`,`localhost:${port}`].includes(req.headers.host)){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','Content-Security-Policy':"default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; frame-ancestors 'none'"});res.end(fs.readFileSync(path.join(root,'assets/update-panel.html')));return;}
+ const allowed=req.headers.origin===origin||req.headers.origin==='http://localhost:8080'||req.headers.origin===`http://127.0.0.1:${port}`||req.headers.origin===`http://localhost:${port}`;
+ if(![`127.0.0.1:${port}`,`localhost:${port}`].includes(req.headers.host)||(!allowed&&!(req.method==='GET'&&['/panel','/status'].includes(req.url)))){res.writeHead(403);res.end();return;}
+ const headers={'Access-Control-Allow-Origin':req.headers.origin||`http://127.0.0.1:${port}`,'Vary':'Origin','Content-Type':'application/json','Cache-Control':'no-store','Access-Control-Allow-Methods':'GET, POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Access-Control-Allow-Private-Network':'true'};
  const reply=(code,value)=>{res.writeHead(code,headers);res.end(JSON.stringify(value));};
  if(req.method==='OPTIONS'){res.writeHead(204,headers);res.end();return;}
  if(req.url==='/status'&&req.method==='GET'){reply(200,state());return;}
@@ -25,6 +26,7 @@ const server=http.createServer((req,res)=>{
  const next={status:'queued',startedAt:new Date().toISOString(),message:'取得依頼を送信しています。'};save(next);
  execFile(cli,['queue','--thread',thread,'--message',prompt,'--resume'],{cwd:root,timeout:20000,maxBuffer:262144},(error,stdout,stderr)=>{
   if(error){save({...next,status:'failed',message:'Codexへの取得依頼に失敗しました。Codexを起動して再試行してください。'});reply(503,state());return;}
+  if(/failed|warning|could not|unable/i.test(stderr)){console.error('Queue resume warning:',stderr);save({...next,status:'failed',message:'取得依頼は保存されましたがCodexを開始できませんでした。Codexアプリでこのタスクを開いてください。'});reply(503,state());return;}
   // Queue acceptance is distinct from the agent actually starting the work.
   if(state().status==='queued')save({...next,message:'Codexに取得を依頼しました。開始を待っています。'});
   reply(202,state());

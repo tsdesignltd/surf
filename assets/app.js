@@ -99,17 +99,23 @@ load().then(()=>{initMap();render()}).catch(e=>{$('data-error').hidden=false;$('
 
 const updateButton=$('start-update'),updateStatus=$('update-status');
 let updatePoll;
+function updateBusy(busy,label='情報取得中…'){updateButton.disabled=busy;updateButton.classList.toggle('is-updating',busy);updateButton.setAttribute('aria-busy',String(busy));updateButton.textContent=busy?label:'情報取得を開始';}
 function showUpdate(message){updateStatus.hidden=false;updateStatus.textContent=message;}
-function displayUpdate(result){
- const busy=['queued','running'].includes(result.status);updateButton.disabled=busy;updateButton.textContent=busy?'情報取得中…':'情報取得を開始';
- showUpdate(result.message||(result.status==='running'?'BCM・Surflineの全対象を取得しています。':'取得開始を待っています。'));
- return busy;
-}
-async function pollUpdate(){try{const res=await fetch('http://127.0.0.1:8766/status',{signal:AbortSignal.timeout(8000)});if(!res.ok)throw Error();const result=await res.json();if(displayUpdate(result)){updatePoll=setTimeout(pollUpdate,5000);}else if(result.status==='complete'){await load();render();}}catch{updateButton.disabled=false;updateButton.textContent='情報取得を開始';showUpdate('取得受付に接続できません。このMacで取得受付を起動して再試行してください。');}}
-updateButton.addEventListener('click',async()=>{
- clearTimeout(updatePoll);updateButton.disabled=true;updateButton.textContent='取得を依頼中…';showUpdate('このMacのCodexに、全対象の取得を依頼しています。');
- try{const res=await fetch('http://127.0.0.1:8766/start',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}',signal:AbortSignal.timeout(25000)});const result=await res.json();if(!res.ok)throw Error(result.message||'取得依頼に失敗しました。');if(displayUpdate(result))updatePoll=setTimeout(pollUpdate,5000);}
- catch(error){updateButton.disabled=false;updateButton.textContent='情報取得を開始';showUpdate(error.message==='Failed to fetch'||error.name==='TimeoutError'?'取得受付に接続できません。このMacでCodexと取得受付を起動し、ブラウザのローカルネットワーク接続を許可してください。':error.message);}
+updateButton.addEventListener('click',()=>{
+ const panel=window.open('http://127.0.0.1:8766/panel','surf-update','popup,width=540,height=480');
+ if(!panel){showUpdate('取得画面が開けませんでした。ポップアップを許可して再試行してください。');return;}
+ updateBusy(true,'取得画面を起動中…');showUpdate('取得画面で「全ポイントの取得を開始」を押してください。このMacのCodexで実行します。');
+ let started=Date.now(),previous=data.retrievedAt;
+ clearInterval(updatePoll);updatePoll=setInterval(async()=>{
+  if(panel.closed||Date.now()-started>1800000){clearInterval(updatePoll);updateBusy(false);return;}
+  try{await load();if(data.retrievedAt!==previous){render();showUpdate('新しい公開データを読み込みました。取得全体の進行状況は取得画面で確認できます。');previous=data.retrievedAt;}}catch{}
+ },15000);
+});
+window.addEventListener('message',event=>{
+ if(event.origin!=='http://127.0.0.1:8766'||event.data?.type!=='surf-update-status')return;
+ const result=event.data,busy=['queued','running'].includes(result.status);
+ updateBusy(busy,result.status==='queued'?'取得開始を待機中…':'全ポイントを取得中…');showUpdate(result.message);
+ if(!busy){clearInterval(updatePoll);if(result.status==='complete')load().then(render).catch(()=>showUpdate('公開データを読み込めませんでした。ページを再読み込みしてください。'));}
 });
 
 $('level-filter').addEventListener('change',e=>{levelFilter=e.target.value;render();});

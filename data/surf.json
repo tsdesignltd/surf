@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-03T09:08:26.982656+00:00",
+  "retrievedAt": "2026-12-03T09:16:58.402996+00:00",
   "modelRunAt": "2026-11-26T09:00:00+09:00",
   "updateMode": "scheduled-browser",
   "spots": [
@@ -1027,13 +1027,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T14:15:00+09:00",
+        "updatedAt": "2026-12-03T18:00:00+09:00",
         "score": 20,
-        "size": "ヒザたまのsetモモ",
+        "size": "モモsetコシ",
         "wind": {
           "relative": "サイドオン",
           "strength": "強",
-          "direction": "南西",
+          "direction": "南南西",
           "speedMps": null,
           "source": "BCM"
         }

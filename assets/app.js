@@ -110,18 +110,15 @@ function displayUpdate(result){
  if(busy)updatePoll=setTimeout(pollUpdate,3000);
  else if(result.status==='complete')load().then(render).catch(()=>showUpdate('公開データを読み込めませんでした。ページを再読み込みしてください。'));
 }
-async function updateFetch(route,options={}){const res=await fetch(updateOrigin+route,{...options,cache:'no-store',signal:AbortSignal.timeout(30000)});const result=await res.json();if(!res.ok&&result.status!=='failed')throw Error('取得受付に接続できませんでした。');return result;}
+async function updateFetch(route,options={}){const res=await fetch(updateOrigin+route,{...options,mode:'cors',credentials:'omit',targetAddressSpace:'loopback',cache:'no-store',signal:AbortSignal.timeout(30000)});const result=await res.json();if(!res.ok&&result.status!=='failed')throw Error('取得受付に接続できませんでした。');return result;}
 async function pollUpdate(){try{displayUpdate(await updateFetch('/status'));}catch{updateBusy(false);showUpdate('取得受付との接続が切れました。取得受付を確認して再試行してください。');}}
 updateButton.addEventListener('click',async()=>{
  updateBusy(true,'取得受付に接続中…');showUpdate('全ポイントの取得を開始しています。この画面で進行状況を表示します。');
- // A same-window navigation keeps the full map UI and avoids cross-network embedded requests.
- if(location.origin!==updateOrigin){location.assign(updateOrigin+'/?update=1');return;}
  if(updateRequest)return;updateRequest=true;
  try{const current=await updateFetch('/status');displayUpdate(['queued','running'].includes(current.status)?current:await updateFetch('/start',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'}));}
- catch{updateBusy(false);showUpdate('取得依頼に失敗しました。取得受付とCodexの起動を確認して再試行してください。');}
+ catch{updateBusy(false);showUpdate('このMacの取得受付に接続できません。取得受付の起動と、このサイトへのローカル接続許可を確認して再試行してください。');}
  finally{updateRequest=false;}
 });
-if(location.origin===updateOrigin&&new URLSearchParams(location.search).get('update')==='1'){history.replaceState(null,'',location.pathname+location.hash);queueMicrotask(()=>updateButton.click());}
 
 $('level-filter').addEventListener('change',e=>{levelFilter=e.target.value;render();});
 $('wind-filter').addEventListener('change',e=>{windFilter=e.target.value;render();});

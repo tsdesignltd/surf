@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-03T10:05:08.445313+00:00",
+  "retrievedAt": "2026-12-03T10:21:52.984923+00:00",
   "modelRunAt": "2026-11-26T09:00:00+09:00",
   "updateMode": "scheduled-browser",
   "spots": [
@@ -297,44 +297,59 @@
       },
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
-          "date": "2026-11-30",
+          "date": "2026-12-04",
           "min": 0,
-          "max": 0
+          "max": 0.3
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-05",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 0.9
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
           "min": 0,
-          "max": 0
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
+          "min": 0,
+          "max": 0.3
         }
       ],
       "region": "鎌倉",
       "bcmArea": 5,
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
+      "modelRunAt": null
     },
     {
       "id": "yuigahama",
@@ -360,44 +375,59 @@
       },
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
-          "min": 0.3,
-          "max": 0.6
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-12-05",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "min": 0,
-          "max": 0
+          "max": 0.3
         },
         {
-          "date": "2026-12-01",
-          "min": 0.6,
-          "max": 0.9
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "min": 0,
-          "max": 0
+          "max": 0.3
         }
       ],
       "region": "鎌倉",
       "bcmArea": 5,
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
+      "modelRunAt": null
     },
     {
       "id": "shichirigahama",
@@ -423,44 +453,59 @@
       },
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
-          "min": 0,
-          "max": 0
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
       "region": "鎌倉",
       "bcmArea": 5,
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "サイド",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
+      "modelRunAt": null
     },
     {
       "id": "roa",
@@ -486,44 +531,59 @@
       },
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
-          "min": 0,
-          "max": 0
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
           "min": 0,
-          "max": 0
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
+          "min": 0,
+          "max": 0.3
         }
       ],
       "region": "鎌倉",
       "bcmArea": 5,
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
+      "modelRunAt": null
     },
     {
       "id": "minegahara",
@@ -549,44 +609,59 @@
       },
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
-          "min": 0,
-          "max": 0
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
       "region": "鎌倉",
       "bcmArea": 5,
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
+      "modelRunAt": null
     },
     {
       "id": "kamakomae",
@@ -612,44 +687,59 @@
       },
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
+          "date": "2026-12-04",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
       "region": "鎌倉",
       "bcmArea": 5,
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
+      "modelRunAt": null
     },
     {
       "id": "koshigoe",
@@ -751,45 +841,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-11-29",
-          "min": 1.5,
-          "max": 2.1
-        },
-        {
-          "date": "2026-11-30",
+          "date": "2026-12-04",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.9,
-          "max": 1.2
+          "max": 1.4
         },
         {
-          "date": "2026-12-02",
-          "min": 0,
-          "max": 0.3
+          "date": "2026-12-07",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-09",
+          "min": 0.3,
+          "max": 0.6
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.6,
+        "max": 0.9,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      }
     },
     {
       "id": "kugenuma",
@@ -827,45 +930,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-11-29",
-          "min": 1.2,
-          "max": 2
-        },
-        {
-          "date": "2026-11-30",
+          "date": "2026-12-04",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.9,
-          "max": 1.2
+          "max": 1.4
         },
         {
-          "date": "2026-12-02",
-          "min": 0,
-          "max": 0.3
+          "date": "2026-12-07",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-09",
+          "min": 0.3,
+          "max": 0.6
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.6,
+        "max": 0.9,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      }
     },
     {
       "id": "tsujido",
@@ -902,45 +1018,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
-          "min": 0,
-          "max": 0
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      }
     },
     {
       "id": "chisan",
@@ -975,45 +1104,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-12-06",
           "min": 0.9,
           "max": 1.2
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "min": 0,
-          "max": 0
+          "max": 0.3
         },
         {
-          "date": "2026-12-01",
-          "min": 0.6,
-          "max": 1.1
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      }
     },
     {
       "id": "park",
@@ -1049,45 +1191,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
-          "min": 0,
-          "max": 0
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      }
     },
     {
       "id": "southern",
@@ -1119,45 +1274,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
-          "min": 0,
-          "max": 0
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
+        }
+      }
     },
     {
       "id": "namakon",
@@ -1193,45 +1361,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
-          "min": 0,
-          "max": 0
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 19,
+          "speedMps": 5.3,
+          "strength": "5.3 m/s"
+        }
+      }
     },
     {
       "id": "isoko",
@@ -1263,45 +1444,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "min": 0,
-          "max": 0
+          "max": 0.3
         },
         {
-          "date": "2026-12-01",
-          "min": 0.6,
-          "max": 0.9
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 19,
+          "speedMps": 5.3,
+          "strength": "5.3 m/s"
+        }
+      }
     },
     {
       "id": "oiso",
@@ -1337,45 +1531,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-07",
           "min": 0,
-          "max": 0
+          "max": 0.3
         },
         {
-          "date": "2026-12-01",
-          "min": 0.6,
-          "max": 0.9
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 19,
+          "speedMps": 5.3,
+          "strength": "5.3 m/s"
+        }
+      }
     },
     {
       "id": "genji",
@@ -1408,45 +1615,58 @@
         }
       },
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-03",
           "min": 0,
           "max": 0.3
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-04",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-05",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-29",
-          "min": 0.9,
-          "max": 1.2
-        },
-        {
-          "date": "2026-11-30",
-          "min": 0,
-          "max": 0
-        },
-        {
-          "date": "2026-12-01",
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 1.1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-07",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0,
+          "max": 0.3
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 19,
+          "speedMps": 5.3,
+          "strength": "5.3 m/s"
+        }
+      }
     },
     {
       "id": "odawara",
@@ -1463,45 +1683,58 @@
       "feature": "BCMはDATA波情報のため現地点数なし。波のサイズはSurflineの予想。地図は小田原市沿岸の代表位置です。",
       "surflineUrl": "https://www.surfline.com/surf-report/odawara/584204204e65fad6a77098f5",
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-11-26T20:41:11+09:00",
+      "forecastRetrievedAt": "2026-12-03T10:21:52.984923+00:00",
       "forecasts": [
         {
-          "date": "2026-11-26",
+          "date": "2026-12-03",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-12-04",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
           "min": 0.6,
           "max": 0.9
         },
         {
-          "date": "2026-11-29",
+          "date": "2026-12-07",
           "min": 0.3,
           "max": 0.6
         },
         {
-          "date": "2026-11-30",
+          "date": "2026-12-08",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-09",
           "min": 0,
           "max": 0.3
-        },
-        {
-          "date": "2026-12-01",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-02",
-          "min": 0.3,
-          "max": 0.6
         }
       ],
-      "forecastAutoUpdate": true
+      "forecastAutoUpdate": true,
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.3,
+        "max": 0.6,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 19,
+          "speedMps": 5.3,
+          "strength": "5.3 m/s"
+        }
+      }
     },
     {
       "id": "onjuku-iwawada",

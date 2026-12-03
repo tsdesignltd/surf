@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-03T00:22:52.499012+00:00",
+  "retrievedAt": "2026-12-03T08:59:52.588147+00:00",
   "modelRunAt": "2026-11-26T09:00:00+09:00",
   "updateMode": "scheduled-browser",
   "spots": [
@@ -28,7 +28,7 @@
         {
           "date": "2026-12-04",
           "min": 0,
-          "max": 0
+          "max": 0.3
         },
         {
           "date": "2026-12-05",
@@ -37,8 +37,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-07",
@@ -47,8 +47,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0,
+          "max": 0.3
         },
         {
           "date": "2026-12-09",
@@ -58,18 +58,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0,
-        "max": 0,
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 25,
-          "speedMps": 6.9,
-          "strength": "6.9 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "chojagasaki",
@@ -96,7 +96,7 @@
         {
           "date": "2026-12-04",
           "min": 0,
-          "max": 0
+          "max": 0.3
         },
         {
           "date": "2026-12-05",
@@ -105,8 +105,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-07",
@@ -115,8 +115,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0,
+          "max": 0.3
         },
         {
           "date": "2026-12-09",
@@ -126,18 +126,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0,
-        "max": 0,
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 25,
-          "speedMps": 6.9,
-          "strength": "6.9 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "zushi",
@@ -153,18 +153,18 @@
       "surflineUrl": "https://www.surfline.com/surf-report/zushi-kaigan/640a7722606c452ee2bda456",
       "observation": null,
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00",
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00",
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0,
-        "max": 0,
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 25,
-          "speedMps": 6.9,
-          "strength": "6.9 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
       "forecasts": [
@@ -176,7 +176,7 @@
         {
           "date": "2026-12-04",
           "min": 0,
-          "max": 0
+          "max": 0.3
         },
         {
           "date": "2026-12-05",
@@ -185,8 +185,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-07",
@@ -195,8 +195,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0,
+          "max": 0.3
         },
         {
           "date": "2026-12-09",
@@ -220,18 +220,18 @@
       "surflineUrl": "https://www.surfline.com/surf-report/osaki/584204204e65fad6a7709760",
       "observation": null,
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00",
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00",
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0,
-        "max": 0,
+        "min": 0.3,
+        "max": 0.6,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 25,
-          "speedMps": 6.9,
-          "strength": "6.9 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
       "forecasts": [
@@ -252,8 +252,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 1.1
         },
         {
           "date": "2026-12-07",
@@ -262,8 +262,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0,
+          "max": 0.3
         },
         {
           "date": "2026-12-09",
@@ -284,13 +284,13 @@
       "surflineUrl": "https://www.surfline.com/surf-report/zaimokuza/584204204e65fad6a7709763",
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:30:00+09:00",
+        "updatedAt": "2026-12-03T13:10:00+09:00",
         "score": 15,
-        "size": "スネsetヒザ",
+        "size": "モモ～コシ",
         "wind": {
           "relative": "オンショア",
-          "strength": "中",
-          "direction": "南西",
+          "strength": "強",
+          "direction": "南南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -346,13 +346,13 @@
       "surflineUrl": "https://www.surfline.com/surf-report/yuigahama/584204204e65fad6a7709764",
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:20:00+09:00",
-        "score": 15,
-        "size": "スネsetヒザ",
+        "updatedAt": "2026-12-03T16:30:00+09:00",
+        "score": 20,
+        "size": "モモ～コシたまのsetハラ",
         "wind": {
           "relative": "オンショア",
-          "strength": "中",
-          "direction": "南西",
+          "strength": "強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -408,13 +408,13 @@
       "surflineUrl": "https://www.surfline.com/surf-report/shichirigahama/584204204e65fad6a7709767",
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:25:00+09:00",
+        "updatedAt": "2026-12-03T16:00:00+09:00",
         "score": 15,
-        "size": "ヒザsetモモ",
+        "size": "モモ～コシ",
         "wind": {
           "relative": "オンショア",
-          "strength": "中",
-          "direction": "南南西",
+          "strength": "やや強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -470,12 +470,12 @@
       "surflineUrl": "https://www.surfline.com/surf-report/roa/584204204e65fad6a7709769",
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:35:00+09:00",
-        "score": 10,
-        "size": "ヒザsetモモ",
+        "updatedAt": "2026-12-03T13:15:00+09:00",
+        "score": 15,
+        "size": "ヒザ～モモたまのsetコシ",
         "wind": {
           "relative": "オンショア",
-          "strength": "中",
+          "strength": "強",
           "direction": "南南西",
           "speedMps": null,
           "source": "BCM"
@@ -532,13 +532,13 @@
       "surflineUrl": "https://www.surfline.com/surf-report/minegahara/584204204e65fad6a770976a",
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:45:00+09:00",
+        "updatedAt": "2026-12-03T13:20:00+09:00",
         "score": 15,
-        "size": "ヒザsetモモ",
+        "size": "モモsetコシ",
         "wind": {
-          "relative": "サイド",
-          "strength": "弱",
-          "direction": "西北西",
+          "relative": "オンショア",
+          "strength": "強",
+          "direction": "南南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -594,13 +594,13 @@
       "surflineUrl": "https://www.surfline.com/surf-report/kamakomae/584204204e65fad6a770976c",
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:55:00+09:00",
-        "score": 15,
-        "size": "ヒザsetモモ",
+        "updatedAt": "2026-12-03T16:25:00+09:00",
+        "score": 20,
+        "size": "モモ～コシたまのsetハラ",
         "wind": {
-          "relative": "サイド",
-          "strength": "弱",
-          "direction": "西北西",
+          "relative": "オンショア",
+          "strength": "強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -678,8 +678,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-07",
@@ -688,8 +688,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.9,
-          "max": 1.2
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -699,18 +699,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0,
-        "max": 0.3,
+        "min": 0.6,
+        "max": 0.9,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 25,
-          "speedMps": 6.9,
-          "strength": "6.9 m/s"
+          "speedKph": 44,
+          "speedMps": 12.2,
+          "strength": "12.2 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00",
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00",
       "forecastAutoUpdate": true
     },
     {
@@ -733,13 +733,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:30:00+09:00",
-        "score": 10,
-        "size": "スネ",
+        "updatedAt": "2026-12-03T16:15:00+09:00",
+        "score": 15,
+        "size": "ヒザ～モモたまのsetコシ",
         "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
+          "relative": "サイドオン",
+          "strength": "やや強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -808,13 +808,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:10:00+09:00",
-        "score": 25,
-        "size": "ヒザ～モモたまのsetコシ",
+        "updatedAt": "2026-12-03T16:40:00+09:00",
+        "score": 20,
+        "size": "コシ～ハラ",
         "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
+          "relative": "オンショア",
+          "strength": "強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -882,13 +882,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:25:00+09:00",
+        "updatedAt": "2026-12-03T16:30:00+09:00",
         "score": 20,
-        "size": "ヒザ～モモたまのsetコシ",
+        "size": "コシsetハラ",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "微",
-          "direction": "西南西",
+          "relative": "オンショア",
+          "strength": "やや強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -954,13 +954,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T09:10:00+09:00",
-        "score": 25,
-        "size": "モモ～コシ",
+        "updatedAt": "2026-12-03T17:30:00+09:00",
+        "score": 20,
+        "size": "コシ～ハラ",
         "wind": {
-          "relative": "オフショア",
-          "strength": "弱",
-          "direction": "北北東",
+          "relative": "オンショア",
+          "strength": "やや強",
+          "direction": "南南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1027,13 +1027,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:00:00+09:00",
+        "updatedAt": "2026-12-03T14:15:00+09:00",
         "score": 20,
-        "size": "ヒザsetモモ",
+        "size": "ヒザたまのsetモモ",
         "wind": {
-          "relative": "オフショア",
-          "strength": "弱",
-          "direction": "北",
+          "relative": "サイドオン",
+          "strength": "強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1096,13 +1096,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:50:00+09:00",
-        "score": 15,
-        "size": "ヒザ～モモsetコシ",
+        "updatedAt": "2026-12-03T14:45:00+09:00",
+        "score": 20,
+        "size": "モモsetコシ",
         "wind": {
-          "relative": "オフショア",
-          "strength": "微",
-          "direction": "北",
+          "relative": "オンショア",
+          "strength": "強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1169,13 +1169,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:50:00+09:00",
-        "score": 20,
-        "size": "ヒザ～モモsetコシ",
+        "updatedAt": "2026-12-03T16:15:00+09:00",
+        "score": 15,
+        "size": "モモ～ハラ",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "弱",
-          "direction": "西南西",
+          "relative": "オンショア",
+          "strength": "強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1238,13 +1238,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:50:00+09:00",
-        "score": 25,
-        "size": "モモsetコシ",
+        "updatedAt": "2026-12-03T13:50:00+09:00",
+        "score": 15,
+        "size": "モモ～コシ",
         "wind": {
-          "relative": "サイド",
-          "strength": "弱",
-          "direction": "南西",
+          "relative": "サイドオン",
+          "strength": "やや強",
+          "direction": "南南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1311,13 +1311,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:45:00+09:00",
+        "updatedAt": "2026-12-03T16:45:00+09:00",
         "score": 20,
-        "size": "モモたまのsetコシ",
+        "size": "コシ～ハラ",
         "wind": {
-          "relative": "サイド",
-          "strength": "弱",
-          "direction": "南西",
+          "relative": "サイドオン",
+          "strength": "強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1381,13 +1381,13 @@
       ],
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:40:00+09:00",
-        "score": 20,
+        "updatedAt": "2026-12-03T13:50:00+09:00",
+        "score": 10,
         "size": "ヒザsetモモ",
         "wind": {
           "relative": "サイドオン",
-          "strength": "弱",
-          "direction": "東",
+          "strength": "やや強",
+          "direction": "南南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1509,361 +1509,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:45:00+09:00",
-        "score": 10,
-        "size": "スネ～ヒザたまのsetモモ",
+        "updatedAt": "2026-12-03T15:05:00+09:00",
+        "score": 15,
+        "size": "ヒザ～モモ",
         "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
-          "speedMps": null,
-          "source": "BCM"
-        }
-      },
-      "modelRunAt": null,
-      "forecasts": [
-        {
-          "date": "2026-12-03",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-04",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-05",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-06",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
-          "date": "2026-12-07",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-08",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-09",
-          "min": 0,
-          "max": 0.3
-        }
-      ],
-      "currentForecast": {
-        "date": "2026-12-03",
-        "min": 0.6,
-        "max": 0.9,
-        "wind": {
-          "source": "Surfline",
-          "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 19,
-          "speedMps": 5.3,
-          "strength": "5.3 m/s"
-        }
-      },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
-    },
-    {
-      "id": "onjuku",
-      "name": "御宿・メイン",
-      "english": "ONJUKU",
-      "region": "千葉南",
-      "bcmArea": 4,
-      "lat": 35.183056,
-      "lon": 140.354167,
-      "positionNote": "BCMポイントガイドの地図位置。入水地点の案内ではありません。",
-      "feature": "砂浜のポイント。地形・流れ・混雑と現地の利用ルールを岸から確認。",
-      "bcmUrl": "https://m.bc01.com/wave/4/40",
-      "guideUrl": "https://m.bc01.com/wave/point/4/40",
-      "checkSchedule": [
-        "06:40",
-        "09:15",
-        "13:00",
-        "15:00"
-      ],
-      "surflineUrl": "https://www.surfline.com/surf-report/onjuku/584204204e65fad6a7709743",
-      "forecastAutoUpdate": true,
-      "observation": {
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:30:00+09:00",
-        "score": 25,
-        "size": "モモsetコシたまにハラ",
-        "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
-          "speedMps": null,
-          "source": "BCM"
-        }
-      },
-      "modelRunAt": null,
-      "forecasts": [
-        {
-          "date": "2026-12-03",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-04",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-05",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-06",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-07",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-08",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-09",
-          "min": 0,
-          "max": 0.3
-        }
-      ],
-      "currentForecast": {
-        "date": "2026-12-03",
-        "min": 0.3,
-        "max": 0.6,
-        "wind": {
-          "source": "Surfline",
+          "strength": "やや強",
           "direction": "南西",
-          "relative": "オンショア",
-          "speedKph": 19,
-          "speedMps": 5.3,
-          "strength": "5.3 m/s"
-        }
-      },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
-    },
-    {
-      "id": "onjuku-gyoko",
-      "name": "御宿・漁港",
-      "english": "ONJUKU GYOKO",
-      "region": "千葉南",
-      "bcmArea": 4,
-      "lat": 35.181111,
-      "lon": 140.349167,
-      "positionNote": "BCMポイントガイドの地図位置。入水地点の案内ではありません。",
-      "feature": "砂浜のポイント。地形・流れ・混雑と現地の利用ルールを岸から確認。 SurflineはOnjukuのエリア予想を参照。",
-      "bcmUrl": "https://m.bc01.com/wave/4/39",
-      "guideUrl": "https://m.bc01.com/wave/point/4/39",
-      "checkSchedule": [
-        "04:45",
-        "06:40",
-        "09:15",
-        "13:00",
-        "15:00"
-      ],
-      "surflineUrl": "https://www.surfline.com/surf-report/onjuku/584204204e65fad6a7709743",
-      "forecastAutoUpdate": true,
-      "observation": {
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:30:00+09:00",
-        "score": 20,
-        "size": "ヒザsetモモたまにコシ",
-        "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
-          "speedMps": null,
-          "source": "BCM"
-        }
-      },
-      "modelRunAt": null,
-      "forecasts": [
-        {
-          "date": "2026-12-03",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-04",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-05",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-06",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-07",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-08",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-09",
-          "min": 0,
-          "max": 0.3
-        }
-      ],
-      "currentForecast": {
-        "date": "2026-12-03",
-        "min": 0.3,
-        "max": 0.6,
-        "wind": {
-          "source": "Surfline",
-          "direction": "南西",
-          "relative": "オンショア",
-          "speedKph": 19,
-          "speedMps": 5.3,
-          "strength": "5.3 m/s"
-        }
-      },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
-    },
-    {
-      "id": "hebara",
-      "name": "部原・メイン",
-      "english": "HEBARA",
-      "region": "千葉南",
-      "bcmArea": 4,
-      "lat": 35.167222,
-      "lon": 140.334722,
-      "positionNote": "BCMポイントガイドの地図位置。入水地点の案内ではありません。",
-      "feature": "砂浜のポイント。地形・流れ・混雑と現地の利用ルールを岸から確認。",
-      "bcmUrl": "https://m.bc01.com/wave/4/41",
-      "guideUrl": "https://m.bc01.com/wave/point/4/41",
-      "checkSchedule": [
-        "05:00",
-        "06:15",
-        "08:45",
-        "12:30",
-        "16:00"
-      ],
-      "surflineUrl": "https://www.surfline.com/surf-report/hebara/5842041f4e65fad6a7708d98",
-      "forecastAutoUpdate": true,
-      "observation": {
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:20:00+09:00",
-        "score": 25,
-        "size": "ハラsetムネたまにカタ",
-        "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
-          "speedMps": null,
-          "source": "BCM"
-        }
-      },
-      "modelRunAt": null,
-      "forecasts": [
-        {
-          "date": "2026-12-03",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-04",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-05",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-06",
-          "min": 0.6,
-          "max": 0.9
-        },
-        {
-          "date": "2026-12-07",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-08",
-          "min": 0.6,
-          "max": 1.1
-        },
-        {
-          "date": "2026-12-09",
-          "min": 0.3,
-          "max": 0.6
-        }
-      ],
-      "currentForecast": {
-        "date": "2026-12-03",
-        "min": 0.6,
-        "max": 0.9,
-        "wind": {
-          "source": "Surfline",
-          "direction": "南西",
-          "relative": "サイド",
-          "speedKph": 19,
-          "speedMps": 5.3,
-          "strength": "5.3 m/s"
-        }
-      },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
-    },
-    {
-      "id": "maruki",
-      "name": "鴨川・マルキ",
-      "english": "MARUKI",
-      "region": "千葉南",
-      "bcmArea": 4,
-      "lat": 35.120556,
-      "lon": 140.130556,
-      "positionNote": "BCMポイントガイドの地図位置。入水地点の案内ではありません。",
-      "feature": "砂浜のポイント。地形・流れ・混雑と現地の利用ルールを岸から確認。",
-      "bcmUrl": "https://m.bc01.com/wave/4/44",
-      "guideUrl": "https://m.bc01.com/wave/point/4/44",
-      "checkSchedule": [
-        "03:10",
-        "05:30",
-        "07:45",
-        "11:30",
-        "14:00",
-        "16:15"
-      ],
-      "surflineUrl": "https://www.surfline.com/surf-report/maruki/584204204e65fad6a770974a",
-      "forecastAutoUpdate": true,
-      "observation": {
-        "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:25:00+09:00",
-        "score": 20,
-        "size": "コシ～ハラたまのsetムネ",
-        "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1897,8 +1549,268 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.9,
-          "max": 1.4
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-09",
+          "min": 0,
+          "max": 0.3
+        }
+      ],
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.6,
+        "max": 1.1,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
+    },
+    {
+      "id": "onjuku",
+      "name": "御宿・メイン",
+      "english": "ONJUKU",
+      "region": "千葉南",
+      "bcmArea": 4,
+      "lat": 35.183056,
+      "lon": 140.354167,
+      "positionNote": "BCMポイントガイドの地図位置。入水地点の案内ではありません。",
+      "feature": "砂浜のポイント。地形・流れ・混雑と現地の利用ルールを岸から確認。",
+      "bcmUrl": "https://m.bc01.com/wave/4/40",
+      "guideUrl": "https://m.bc01.com/wave/point/4/40",
+      "checkSchedule": [
+        "06:40",
+        "09:15",
+        "13:00",
+        "15:00"
+      ],
+      "surflineUrl": "https://www.surfline.com/surf-report/onjuku/584204204e65fad6a7709743",
+      "forecastAutoUpdate": true,
+      "observation": {
+        "date": "2026-12-03",
+        "updatedAt": "2026-12-03T14:45:00+09:00",
+        "score": 15,
+        "size": "コシ～ハラ",
+        "wind": {
+          "relative": "サイドオン",
+          "strength": "やや強",
+          "direction": "南西",
+          "speedMps": null,
+          "source": "BCM"
+        }
+      },
+      "modelRunAt": null,
+      "forecasts": [
+        {
+          "date": "2026-12-03",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-07",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-09",
+          "min": 0,
+          "max": 0.3
+        }
+      ],
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.6,
+        "max": 0.9,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 31,
+          "speedMps": 8.6,
+          "strength": "8.6 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
+    },
+    {
+      "id": "onjuku-gyoko",
+      "name": "御宿・漁港",
+      "english": "ONJUKU GYOKO",
+      "region": "千葉南",
+      "bcmArea": 4,
+      "lat": 35.181111,
+      "lon": 140.349167,
+      "positionNote": "BCMポイントガイドの地図位置。入水地点の案内ではありません。",
+      "feature": "砂浜のポイント。地形・流れ・混雑と現地の利用ルールを岸から確認。 SurflineはOnjukuのエリア予想を参照。",
+      "bcmUrl": "https://m.bc01.com/wave/4/39",
+      "guideUrl": "https://m.bc01.com/wave/point/4/39",
+      "checkSchedule": [
+        "04:45",
+        "06:40",
+        "09:15",
+        "13:00",
+        "15:00"
+      ],
+      "surflineUrl": "https://www.surfline.com/surf-report/onjuku/584204204e65fad6a7709743",
+      "forecastAutoUpdate": true,
+      "observation": {
+        "date": "2026-12-03",
+        "updatedAt": "2026-12-03T14:40:00+09:00",
+        "score": 20,
+        "size": "モモ～コシ",
+        "wind": {
+          "relative": "サイドオン",
+          "strength": "やや強",
+          "direction": "南西",
+          "speedMps": null,
+          "source": "BCM"
+        }
+      },
+      "modelRunAt": null,
+      "forecasts": [
+        {
+          "date": "2026-12-03",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-07",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-09",
+          "min": 0,
+          "max": 0.3
+        }
+      ],
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.6,
+        "max": 0.9,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "オンショア",
+          "speedKph": 31,
+          "speedMps": 8.6,
+          "strength": "8.6 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
+    },
+    {
+      "id": "hebara",
+      "name": "部原・メイン",
+      "english": "HEBARA",
+      "region": "千葉南",
+      "bcmArea": 4,
+      "lat": 35.167222,
+      "lon": 140.334722,
+      "positionNote": "BCMポイントガイドの地図位置。入水地点の案内ではありません。",
+      "feature": "砂浜のポイント。地形・流れ・混雑と現地の利用ルールを岸から確認。",
+      "bcmUrl": "https://m.bc01.com/wave/4/41",
+      "guideUrl": "https://m.bc01.com/wave/point/4/41",
+      "checkSchedule": [
+        "05:00",
+        "06:15",
+        "08:45",
+        "12:30",
+        "16:00"
+      ],
+      "surflineUrl": "https://www.surfline.com/surf-report/hebara/5842041f4e65fad6a7708d98",
+      "forecastAutoUpdate": true,
+      "observation": {
+        "date": "2026-12-03",
+        "updatedAt": "2026-12-03T15:40:00+09:00",
+        "score": 10,
+        "size": "setモモ",
+        "wind": {
+          "relative": "サイドオフ",
+          "strength": "中",
+          "direction": "西南西",
+          "speedMps": null,
+          "source": "BCM"
+        }
+      },
+      "modelRunAt": null,
+      "forecasts": [
+        {
+          "date": "2026-12-03",
+          "min": 0.6,
+          "max": 0.9
+        },
+        {
+          "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
+          "date": "2026-12-07",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -1913,13 +1825,101 @@
         "wind": {
           "source": "Surfline",
           "direction": "南西",
-          "relative": "サイド",
-          "speedKph": 40,
-          "speedMps": 11.1,
-          "strength": "11.1 m/s"
+          "relative": "オフショア",
+          "speedKph": 31,
+          "speedMps": 8.6,
+          "strength": "8.6 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
+    },
+    {
+      "id": "maruki",
+      "name": "鴨川・マルキ",
+      "english": "MARUKI",
+      "region": "千葉南",
+      "bcmArea": 4,
+      "lat": 35.120556,
+      "lon": 140.130556,
+      "positionNote": "BCMポイントガイドの地図位置。入水地点の案内ではありません。",
+      "feature": "砂浜のポイント。地形・流れ・混雑と現地の利用ルールを岸から確認。",
+      "bcmUrl": "https://m.bc01.com/wave/4/44",
+      "guideUrl": "https://m.bc01.com/wave/point/4/44",
+      "checkSchedule": [
+        "03:10",
+        "05:30",
+        "07:45",
+        "11:30",
+        "14:00",
+        "16:15"
+      ],
+      "surflineUrl": "https://www.surfline.com/surf-report/maruki/584204204e65fad6a770974a",
+      "forecastAutoUpdate": true,
+      "observation": {
+        "date": "2026-12-03",
+        "updatedAt": "2026-12-03T15:50:00+09:00",
+        "score": 20,
+        "size": "コシ～ハラ",
+        "wind": {
+          "relative": "サイドオン",
+          "strength": "中",
+          "direction": "南西",
+          "speedMps": null,
+          "source": "BCM"
+        }
+      },
+      "modelRunAt": null,
+      "forecasts": [
+        {
+          "date": "2026-12-03",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-04",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-05",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-06",
+          "min": 1.2,
+          "max": 1.5
+        },
+        {
+          "date": "2026-12-07",
+          "min": 0.3,
+          "max": 0.6
+        },
+        {
+          "date": "2026-12-08",
+          "min": 0.6,
+          "max": 0.9
+        },
+        {
+          "date": "2026-12-09",
+          "min": 0.3,
+          "max": 0.6
+        }
+      ],
+      "currentForecast": {
+        "date": "2026-12-03",
+        "min": 0.6,
+        "max": 1.1,
+        "wind": {
+          "source": "Surfline",
+          "direction": "南西",
+          "relative": "サイド",
+          "speedKph": 56,
+          "speedMps": 15.6,
+          "strength": "15.6 m/s"
+        }
+      },
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "shirasuka",
@@ -1946,13 +1946,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:40:00+09:00",
-        "score": 35,
-        "size": "ムネ",
+        "updatedAt": "2026-12-03T16:15:00+09:00",
+        "score": 25,
+        "size": "ハラsetムネ",
         "wind": {
-          "relative": "サイドオフ",
-          "strength": "弱",
-          "direction": "西",
+          "relative": "サイド",
+          "strength": "中",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -1976,8 +1976,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-07",
@@ -1986,8 +1986,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -1998,17 +1998,17 @@
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0.6,
-        "max": 0.9,
+        "max": 1.1,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 24,
-          "speedMps": 6.7,
-          "strength": "6.7 m/s"
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "hanakago",
@@ -2035,13 +2035,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:00:00+09:00",
-        "score": 25,
-        "size": "ハラ～ムネ",
+        "updatedAt": "2026-12-03T16:30:00+09:00",
+        "score": 20,
+        "size": "ハラたまのsetムネ",
         "wind": {
-          "relative": "オフショア",
-          "strength": "微",
-          "direction": "北西",
+          "relative": "サイド",
+          "strength": "中",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2055,8 +2055,8 @@
         },
         {
           "date": "2026-12-04",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-05",
@@ -2065,8 +2065,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.9,
-          "max": 1.2
+          "min": 1.2,
+          "max": 1.5
         },
         {
           "date": "2026-12-07",
@@ -2075,29 +2075,29 @@
         },
         {
           "date": "2026-12-08",
-          "min": 1.2,
-          "max": 1.8
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-09",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         }
       ],
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0.6,
-        "max": 0.9,
+        "max": 1.1,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 24,
-          "speedMps": 6.7,
-          "strength": "6.7 m/s"
+          "speedKph": 36,
+          "speedMps": 10,
+          "strength": "10 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "chitose",
@@ -2122,13 +2122,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:30:00+09:00",
-        "score": 30,
-        "size": "ハラ～ムネ",
+        "updatedAt": "2026-12-03T15:20:00+09:00",
+        "score": 20,
+        "size": "ハラたまのsetムネ",
         "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
+          "relative": "サイドオフ",
+          "strength": "やや強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2152,8 +2152,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-07",
@@ -2162,13 +2162,13 @@
         },
         {
           "date": "2026-12-08",
-          "min": 1.2,
-          "max": 1.8
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-09",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         }
       ],
       "currentForecast": {
@@ -2179,12 +2179,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 24,
-          "speedMps": 6.7,
-          "strength": "6.7 m/s"
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "chikura",
@@ -2209,13 +2209,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:40:00+09:00",
-        "score": 20,
-        "size": "コシsetハラ",
+        "updatedAt": "2026-12-03T15:30:00+09:00",
+        "score": 25,
+        "size": "コシ～ハラたまのsetムネ",
         "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
+          "relative": "オフショア",
+          "strength": "やや強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2266,12 +2266,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 24,
-          "speedMps": 6.7,
-          "strength": "6.7 m/s"
+          "speedKph": 33,
+          "speedMps": 9.2,
+          "strength": "9.2 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "heisaura",
@@ -2296,13 +2296,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:30:00+09:00",
-        "score": 15,
-        "size": "モモ前後",
+        "updatedAt": "2026-12-03T15:35:00+09:00",
+        "score": 10,
+        "size": "ヒザ～モモ",
         "wind": {
-          "relative": "サイドオン",
-          "strength": "弱",
-          "direction": "南南東",
+          "relative": "オンショア",
+          "strength": "強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -2322,12 +2322,12 @@
         {
           "date": "2026-12-05",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
           "date": "2026-12-06",
           "min": 1.2,
-          "max": 1.5
+          "max": 1.8
         },
         {
           "date": "2026-12-07",
@@ -2336,8 +2336,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 1.8,
-          "max": 2.4
+          "min": 1.2,
+          "max": 1.5
         },
         {
           "date": "2026-12-09",
@@ -2347,18 +2347,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0.3,
-        "max": 0.6,
+        "min": 0.9,
+        "max": 1.2,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 39,
-          "speedMps": 10.8,
-          "strength": "10.8 m/s"
+          "speedKph": 54,
+          "speedMps": 15,
+          "strength": "15 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "ohara",
@@ -2382,12 +2382,12 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:30:00+09:00",
+        "updatedAt": "2026-12-03T13:40:00+09:00",
         "score": 20,
-        "size": "ヒザsetモモたまにコシ",
+        "size": "スネsetヒザたまにモモ",
         "wind": {
           "relative": "オフショア",
-          "strength": "弱",
+          "strength": "やや強",
           "direction": "南西",
           "speedMps": null,
           "source": "BCM"
@@ -2412,23 +2412,23 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-07",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-08",
           "min": 0.9,
-          "max": 1.4
+          "max": 1.2
         },
         {
           "date": "2026-12-09",
           "min": 1.2,
-          "max": 1.5
+          "max": 1.8
         }
       ],
       "currentForecast": {
@@ -2439,12 +2439,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 37,
-          "speedMps": 10.3,
-          "strength": "10.3 m/s"
+          "speedKph": 55,
+          "speedMps": 15.3,
+          "strength": "15.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "isumi",
@@ -2468,12 +2468,12 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:20:00+09:00",
+        "updatedAt": "2026-12-03T13:30:00+09:00",
         "score": 20,
-        "size": "コシ～ハラたまのsetムネ",
+        "size": "コシ～ハラsetムネ",
         "wind": {
           "relative": "サイドオフ",
-          "strength": "弱",
+          "strength": "やや強",
           "direction": "南西",
           "speedMps": null,
           "source": "BCM"
@@ -2483,8 +2483,8 @@
       "forecasts": [
         {
           "date": "2026-12-03",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-04",
@@ -2513,8 +2513,8 @@
         },
         {
           "date": "2026-12-09",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         }
       ],
       "currentForecast": {
@@ -2525,12 +2525,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 37,
-          "speedMps": 10.3,
-          "strength": "10.3 m/s"
+          "speedKph": 55,
+          "speedMps": 15.3,
+          "strength": "15.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "taito",
@@ -2556,12 +2556,12 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:40:00+09:00",
+        "updatedAt": "2026-12-03T15:00:00+09:00",
         "score": 20,
-        "size": "ヒザsetモモたまにコシ",
+        "size": "ヒザsetモモ",
         "wind": {
           "relative": "オフショア",
-          "strength": "微",
+          "strength": "中",
           "direction": "南西",
           "speedMps": null,
           "source": "BCM"
@@ -2591,8 +2591,8 @@
         },
         {
           "date": "2026-12-07",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-08",
@@ -2613,12 +2613,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 37,
-          "speedMps": 10.3,
-          "strength": "10.3 m/s"
+          "speedKph": 55,
+          "speedMps": 15.3,
+          "strength": "15.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "shidashita",
@@ -2645,12 +2645,12 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:45:00+09:00",
+        "updatedAt": "2026-12-03T16:45:00+09:00",
         "score": null,
-        "size": "ムネsetカタたまに頭",
+        "size": "コシ～ハラsetムネ",
         "wind": {
           "relative": "オフショア",
-          "strength": "弱",
+          "strength": "やや強",
           "direction": "南西",
           "speedMps": null,
           "source": "BCM"
@@ -2686,7 +2686,7 @@
         {
           "date": "2026-12-08",
           "min": 0.9,
-          "max": 1.2
+          "max": 1.4
         },
         {
           "date": "2026-12-09",
@@ -2700,14 +2700,14 @@
         "max": 0.9,
         "wind": {
           "source": "Surfline",
-          "direction": "南南西",
-          "relative": "サイド",
-          "speedKph": 7,
-          "speedMps": 1.9,
-          "strength": "1.9 m/s"
+          "direction": "南西",
+          "relative": "オフショア",
+          "speedKph": 23,
+          "speedMps": 6.4,
+          "strength": "6.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "torami",
@@ -2734,12 +2734,12 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:15:00+09:00",
-        "score": 40,
-        "size": "ハラ～ムネsetカタ",
+        "updatedAt": "2026-12-03T16:25:00+09:00",
+        "score": 35,
+        "size": "ハラsetムネたまにカタ",
         "wind": {
           "relative": "オフショア",
-          "strength": "微",
+          "strength": "やや強",
           "direction": "南西",
           "speedMps": null,
           "source": "BCM"
@@ -2754,8 +2754,8 @@
         },
         {
           "date": "2026-12-04",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-05",
@@ -2770,33 +2770,33 @@
         {
           "date": "2026-12-07",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
           "date": "2026-12-08",
           "min": 0.9,
-          "max": 1.2
+          "max": 1.4
         },
         {
           "date": "2026-12-09",
           "min": 1.2,
-          "max": 1.5
+          "max": 1.8
         }
       ],
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0.6,
-        "max": 1.1,
+        "max": 0.9,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 37,
-          "speedMps": 10.3,
-          "strength": "10.3 m/s"
+          "speedKph": 55,
+          "speedMps": 15.3,
+          "strength": "15.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "sunrise",
@@ -2823,12 +2823,12 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:55:00+09:00",
-        "score": 35,
-        "size": "ハラ～ムネsetカタ",
+        "updatedAt": "2026-12-03T16:05:00+09:00",
+        "score": 30,
+        "size": "コシ～ハラたまのsetムネ",
         "wind": {
           "relative": "サイドオフ",
-          "strength": "微",
+          "strength": "強",
           "direction": "南西",
           "speedMps": null,
           "source": "BCM"
@@ -2853,23 +2853,23 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
-        },
-        {
-          "date": "2026-12-07",
           "min": 0.6,
           "max": 0.9
         },
         {
+          "date": "2026-12-07",
+          "min": 0.6,
+          "max": 1.1
+        },
+        {
           "date": "2026-12-08",
           "min": 0.9,
-          "max": 1.2
+          "max": 1.4
         },
         {
           "date": "2026-12-09",
-          "min": 0.9,
-          "max": 1.4
+          "min": 1.2,
+          "max": 1.5
         }
       ],
       "currentForecast": {
@@ -2880,12 +2880,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 37,
-          "speedMps": 10.3,
-          "strength": "10.3 m/s"
+          "speedKph": 55,
+          "speedMps": 15.3,
+          "strength": "15.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "ichinomiya",
@@ -2913,12 +2913,12 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T09:10:00+09:00",
-        "score": 30,
-        "size": "ハラ～ムネsetカタ",
+        "updatedAt": "2026-12-03T15:40:00+09:00",
+        "score": 20,
+        "size": "コシsetハラたまにムネ",
         "wind": {
           "relative": "サイドオフ",
-          "strength": "弱",
+          "strength": "やや強",
           "direction": "南西",
           "speedMps": null,
           "source": "BCM"
@@ -2943,13 +2943,13 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-07",
           "min": 0.6,
-          "max": 0.9
+          "max": 1.1
         },
         {
           "date": "2026-12-08",
@@ -2970,12 +2970,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 16,
-          "speedMps": 4.4,
-          "strength": "4.4 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "shirako",
@@ -3000,13 +3000,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:50:00+09:00",
-        "score": 30,
-        "size": "ハラsetムネ",
+        "updatedAt": "2026-12-03T16:10:00+09:00",
+        "score": 25,
+        "size": "コシ～ハラsetムネ",
         "wind": {
-          "relative": "オフショア",
-          "strength": "微",
-          "direction": "西",
+          "relative": "サイドオフ",
+          "strength": "やや強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3030,8 +3030,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.3,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-07",
@@ -3040,8 +3040,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -3056,13 +3056,13 @@
         "wind": {
           "source": "Surfline",
           "direction": "南西",
-          "relative": "サイド",
-          "speedKph": 16,
-          "speedMps": 4.4,
-          "strength": "4.4 m/s"
+          "relative": "オフショア",
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "katagai-gyoko",
@@ -3088,13 +3088,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:00:00+09:00",
+        "updatedAt": "2026-12-03T15:40:00+09:00",
         "score": 20,
-        "size": "ヒザ～モモ",
+        "size": "ヒザ～モモsetコシ",
         "wind": {
-          "relative": "サイドオフ",
-          "strength": "微",
-          "direction": "西",
+          "relative": "サイド",
+          "strength": "強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3118,8 +3118,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.9,
+          "max": 1.4
         },
         {
           "date": "2026-12-07",
@@ -3128,8 +3128,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -3145,12 +3145,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 16,
-          "speedMps": 4.4,
-          "strength": "4.4 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "katagai-shintei",
@@ -3176,13 +3176,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T08:10:00+09:00",
+        "updatedAt": "2026-12-03T15:50:00+09:00",
         "score": null,
-        "size": "ハラ～ムネ",
+        "size": "コシ～ムネ",
         "wind": {
-          "relative": "サイドオフ",
-          "strength": "微",
-          "direction": "西",
+          "relative": "サイド",
+          "strength": "強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3206,8 +3206,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.4
         },
         {
           "date": "2026-12-07",
@@ -3216,8 +3216,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -3228,17 +3228,17 @@
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0.6,
-        "max": 1.1,
+        "max": 0.9,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 16,
-          "speedMps": 4.4,
-          "strength": "4.4 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "sakuda",
@@ -3264,13 +3264,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:45:00+09:00",
+        "updatedAt": "2026-12-03T15:30:00+09:00",
         "score": 30,
-        "size": "ハラsetムネ",
+        "size": "コシ～ハラsetムネ",
         "wind": {
-          "relative": "オフショア",
-          "strength": "微",
-          "direction": "西",
+          "relative": "サイドオフ",
+          "strength": "強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3294,8 +3294,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-07",
@@ -3304,8 +3304,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -3316,17 +3316,17 @@
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0.6,
-        "max": 0.9,
+        "max": 1.1,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 16,
-          "speedMps": 4.4,
-          "strength": "4.4 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "yoshizaki",
@@ -3350,13 +3350,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:25:00+09:00",
+        "updatedAt": "2026-12-03T16:45:00+09:00",
         "score": 20,
-        "size": "モモ～コシたまのsetハラ",
+        "size": "コシ～ハラたまのsetムネ",
         "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
+          "relative": "サイド",
+          "strength": "強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3370,8 +3370,8 @@
         },
         {
           "date": "2026-12-04",
-          "min": 0,
-          "max": 0.3
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-05",
@@ -3380,8 +3380,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.9,
-          "max": 1.4
+          "min": 1.2,
+          "max": 1.8
         },
         {
           "date": "2026-12-07",
@@ -3390,29 +3390,29 @@
         },
         {
           "date": "2026-12-08",
-          "min": 1.2,
-          "max": 1.5
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-09",
-          "min": 0,
-          "max": 0.3
+          "min": 0.3,
+          "max": 0.6
         }
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0.3,
-        "max": 0.6,
+        "min": 0.9,
+        "max": 1.2,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 6,
-          "speedMps": 1.7,
-          "strength": "1.7 m/s"
+          "speedKph": 24,
+          "speedMps": 6.7,
+          "strength": "6.7 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "shiina",
@@ -3438,13 +3438,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T07:55:00+09:00",
-        "score": 20,
-        "size": "モモたまのsetコシ",
+        "updatedAt": "2026-12-03T16:50:00+09:00",
+        "score": 15,
+        "size": "コシ～ハラ",
         "wind": {
-          "relative": "ほぼ無風",
-          "strength": "無風",
-          "direction": "不定",
+          "relative": "サイドオン",
+          "strength": "強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3468,8 +3468,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.9,
-          "max": 1.4
+          "min": 1.2,
+          "max": 1.5
         },
         {
           "date": "2026-12-07",
@@ -3478,8 +3478,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 1.2,
-          "max": 1.5
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -3489,18 +3489,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0.6,
-        "max": 0.9,
+        "min": 0.9,
+        "max": 1.2,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 11,
-          "speedMps": 3.1,
-          "strength": "3.1 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "hasaki",
@@ -3525,13 +3525,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:25:00+09:00",
-        "score": 10,
-        "size": "ヒザ",
+        "updatedAt": "2026-12-03T16:10:00+09:00",
+        "score": 20,
+        "size": "モモ～コシsetハラ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "微",
-          "direction": "北北東",
+          "relative": "オフショア",
+          "strength": "やや強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3545,8 +3545,8 @@
         },
         {
           "date": "2026-12-04",
-          "min": 0,
-          "max": 0.3
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-05",
@@ -3577,17 +3577,17 @@
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0,
-        "max": 0.3,
+        "max": 0,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 11,
-          "speedMps": 3.1,
-          "strength": "3.1 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "hasaki-kanekyu",
@@ -3612,13 +3612,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T06:25:00+09:00",
-        "score": 10,
-        "size": "ヒザ",
+        "updatedAt": "2026-12-03T16:10:00+09:00",
+        "score": 20,
+        "size": "モモ～コシsetハラ",
         "wind": {
-          "relative": "オンショア",
-          "strength": "微",
-          "direction": "北北東",
+          "relative": "オフショア",
+          "strength": "やや強",
+          "direction": "南西",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3632,8 +3632,8 @@
         },
         {
           "date": "2026-12-04",
-          "min": 0,
-          "max": 0.3
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-05",
@@ -3664,17 +3664,17 @@
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0,
-        "max": 0.3,
+        "max": 0,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 11,
-          "speedMps": 3.1,
-          "strength": "3.1 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "iioka",
@@ -3698,13 +3698,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T09:00:00+09:00",
+        "updatedAt": "2026-12-03T15:50:00+09:00",
         "score": 20,
-        "size": "モモ",
+        "size": "モモ～コシ",
         "wind": {
-          "relative": "サイド",
-          "strength": "微",
-          "direction": "西",
+          "relative": "オンショア",
+          "strength": "やや強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3728,8 +3728,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-07",
@@ -3738,8 +3738,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -3749,18 +3749,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0.6,
-        "max": 0.9,
+        "min": 0.9,
+        "max": 1.2,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 11,
-          "speedMps": 3.1,
-          "strength": "3.1 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "iioka-mansion",
@@ -3784,13 +3784,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T09:00:00+09:00",
+        "updatedAt": "2026-12-03T15:50:00+09:00",
         "score": 15,
-        "size": "ヒザ～モモ",
+        "size": "モモ～コシ",
         "wind": {
-          "relative": "サイド",
-          "strength": "微",
-          "direction": "西",
+          "relative": "オンショア",
+          "strength": "やや強",
+          "direction": "南",
           "speedMps": null,
           "source": "BCM"
         }
@@ -3814,8 +3814,8 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.6,
-          "max": 1.1
+          "min": 0.9,
+          "max": 1.2
         },
         {
           "date": "2026-12-07",
@@ -3824,8 +3824,8 @@
         },
         {
           "date": "2026-12-08",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-09",
@@ -3835,18 +3835,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0.6,
-        "max": 0.9,
+        "min": 0.9,
+        "max": 1.2,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 11,
-          "speedMps": 3.1,
-          "strength": "3.1 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     },
     {
       "id": "choshi",
@@ -3881,18 +3881,18 @@
         },
         {
           "date": "2026-12-06",
-          "min": 0.9,
-          "max": 1.4
+          "min": 1.2,
+          "max": 1.8
         },
         {
           "date": "2026-12-07",
-          "min": 0.6,
-          "max": 0.9
+          "min": 0.3,
+          "max": 0.6
         },
         {
           "date": "2026-12-08",
-          "min": 1.2,
-          "max": 1.5
+          "min": 0.6,
+          "max": 0.9
         },
         {
           "date": "2026-12-09",
@@ -3902,18 +3902,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0.3,
-        "max": 0.6,
+        "min": 0.9,
+        "max": 1.2,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 11,
-          "speedMps": 3.1,
-          "strength": "3.1 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T00:22:52.499012+00:00"
+      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
     }
   ],
   "automation": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-03T09:44:59.365061+00:00",
+  "retrievedAt": "2026-12-03T10:05:08.445313+00:00",
   "modelRunAt": "2026-11-26T09:00:00+09:00",
   "updateMode": "scheduled-browser",
   "spots": [
@@ -64,12 +64,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 35,
-          "speedMps": 9.7,
-          "strength": "9.7 m/s"
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "chojagasaki",
@@ -132,12 +132,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 35,
-          "speedMps": 9.7,
-          "strength": "9.7 m/s"
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "zushi",
@@ -153,7 +153,7 @@
       "surflineUrl": "https://www.surfline.com/surf-report/zushi-kaigan/640a7722606c452ee2bda456",
       "observation": null,
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00",
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00",
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0.3,
@@ -162,9 +162,9 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 35,
-          "speedMps": 9.7,
-          "strength": "9.7 m/s"
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
         }
       },
       "forecasts": [
@@ -220,7 +220,7 @@
       "surflineUrl": "https://www.surfline.com/surf-report/osaki/584204204e65fad6a7709760",
       "observation": null,
       "modelRunAt": null,
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00",
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00",
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0.3,
@@ -229,9 +229,9 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 35,
-          "speedMps": 9.7,
-          "strength": "9.7 m/s"
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
         }
       },
       "forecasts": [
@@ -705,12 +705,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 35,
-          "speedMps": 9.7,
-          "strength": "9.7 m/s"
+          "speedKph": 27,
+          "speedMps": 7.5,
+          "strength": "7.5 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00",
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00",
       "forecastAutoUpdate": true
     },
     {
@@ -1566,12 +1566,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 33,
-          "speedMps": 9.2,
-          "strength": "9.2 m/s"
+          "speedKph": 29,
+          "speedMps": 8.1,
+          "strength": "8.1 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "onjuku",
@@ -1652,12 +1652,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 33,
-          "speedMps": 9.2,
-          "strength": "9.2 m/s"
+          "speedKph": 29,
+          "speedMps": 8.1,
+          "strength": "8.1 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "onjuku-gyoko",
@@ -1739,12 +1739,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 33,
-          "speedMps": 9.2,
-          "strength": "9.2 m/s"
+          "speedKph": 29,
+          "speedMps": 8.1,
+          "strength": "8.1 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "hebara",
@@ -1826,12 +1826,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 33,
-          "speedMps": 9.2,
-          "strength": "9.2 m/s"
+          "speedKph": 29,
+          "speedMps": 8.1,
+          "strength": "8.1 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "maruki",
@@ -1914,12 +1914,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 51,
-          "speedMps": 14.2,
-          "strength": "14.2 m/s"
+          "speedKph": 48,
+          "speedMps": 13.3,
+          "strength": "13.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "shirasuka",
@@ -2003,12 +2003,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 32,
-          "speedMps": 8.9,
-          "strength": "8.9 m/s"
+          "speedKph": 29,
+          "speedMps": 8.1,
+          "strength": "8.1 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "hanakago",
@@ -2092,12 +2092,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 32,
-          "speedMps": 8.9,
-          "strength": "8.9 m/s"
+          "speedKph": 29,
+          "speedMps": 8.1,
+          "strength": "8.1 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "chitose",
@@ -2174,17 +2174,17 @@
       "currentForecast": {
         "date": "2026-12-03",
         "min": 0.6,
-        "max": 0.9,
+        "max": 1.1,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 32,
-          "speedMps": 8.9,
-          "strength": "8.9 m/s"
+          "speedKph": 29,
+          "speedMps": 8.1,
+          "strength": "8.1 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "chikura",
@@ -2266,12 +2266,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 32,
-          "speedMps": 8.9,
-          "strength": "8.9 m/s"
+          "speedKph": 29,
+          "speedMps": 8.1,
+          "strength": "8.1 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "heisaura",
@@ -2353,12 +2353,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オンショア",
-          "speedKph": 47,
-          "speedMps": 13.1,
-          "strength": "13.1 m/s"
+          "speedKph": 45,
+          "speedMps": 12.5,
+          "strength": "12.5 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "ohara",
@@ -2439,12 +2439,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 55,
-          "speedMps": 15.3,
-          "strength": "15.3 m/s"
+          "speedKph": 50,
+          "speedMps": 13.9,
+          "strength": "13.9 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T08:59:52.588147+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "isumi",
@@ -2525,12 +2525,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 55,
-          "speedMps": 15.3,
-          "strength": "15.3 m/s"
+          "speedKph": 50,
+          "speedMps": 13.9,
+          "strength": "13.9 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "taito",
@@ -2613,12 +2613,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 55,
-          "speedMps": 15.3,
-          "strength": "15.3 m/s"
+          "speedKph": 50,
+          "speedMps": 13.9,
+          "strength": "13.9 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "shidashita",
@@ -2702,12 +2702,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 27,
-          "speedMps": 7.5,
-          "strength": "7.5 m/s"
+          "speedKph": 25,
+          "speedMps": 6.9,
+          "strength": "6.9 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "torami",
@@ -2791,12 +2791,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 55,
-          "speedMps": 15.3,
-          "strength": "15.3 m/s"
+          "speedKph": 50,
+          "speedMps": 13.9,
+          "strength": "13.9 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "sunrise",
@@ -2880,12 +2880,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 55,
-          "speedMps": 15.3,
-          "strength": "15.3 m/s"
+          "speedKph": 50,
+          "speedMps": 13.9,
+          "strength": "13.9 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "ichinomiya",
@@ -2970,12 +2970,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 39,
-          "speedMps": 10.8,
-          "strength": "10.8 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "shirako",
@@ -3057,12 +3057,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "オフショア",
-          "speedKph": 39,
-          "speedMps": 10.8,
-          "strength": "10.8 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "katagai-gyoko",
@@ -3145,12 +3145,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 39,
-          "speedMps": 10.8,
-          "strength": "10.8 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "katagai-shintei",
@@ -3233,12 +3233,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 39,
-          "speedMps": 10.8,
-          "strength": "10.8 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "sakuda",
@@ -3321,12 +3321,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 39,
-          "speedMps": 10.8,
-          "strength": "10.8 m/s"
+          "speedKph": 37,
+          "speedMps": 10.3,
+          "strength": "10.3 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "yoshizaki",
@@ -3407,12 +3407,12 @@
           "source": "Surfline",
           "direction": "南西",
           "relative": "サイド",
-          "speedKph": 23,
-          "speedMps": 6.4,
-          "strength": "6.4 m/s"
+          "speedKph": 24,
+          "speedMps": 6.7,
+          "strength": "6.7 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     },
     {
       "id": "shiina",
@@ -3902,18 +3902,18 @@
       ],
       "currentForecast": {
         "date": "2026-12-03",
-        "min": 0.9,
-        "max": 1.4,
+        "min": 1.2,
+        "max": 1.5,
         "wind": {
           "source": "Surfline",
           "direction": "南西",
-          "relative": "オンショア",
+          "relative": "サイド",
           "speedKph": 34,
           "speedMps": 9.4,
           "strength": "9.4 m/s"
         }
       },
-      "forecastRetrievedAt": "2026-12-03T09:08:26.982656+00:00"
+      "forecastRetrievedAt": "2026-12-03T10:05:08.445313+00:00"
     }
   ],
   "automation": {

@@ -36,7 +36,7 @@ GitHub Pagesの公開元を `main` ブランチの `/` に設定します。 `.n
 
 ## 風の情報
 
-当日観測の `wind` は `relative`（海岸に対する向き）、`strength`（BCMの微・弱・中・強）、`direction`（吹いてくる方角）、`speedMps`（数値がない場合null）、`source` に分けて保存。詳細では方角の矢印・強さのバー、一覧と地図のツールチップでは要約を表示します。予想データにも同じ形式の `wind` を追加できます。現時点で予想日の風は未取得です。BCMの強さを数値風速に換算せず、当日観測を予想日に流用しません。
+当日観測の `wind` は `relative`（海岸に対する向き）、`strength`（BCMの微・弱・中・強）、`direction`（吹いてくる方角）、`speedMps`（数値がない場合null）、`source` に分けて保存。詳細では方角の矢印・強さのバー、一覧と地図のツールチップでは要約を表示します。予想データにも同じ形式の `wind` を追加できます。予想日の風はSurflineの各日12:00 JSTのモデル値を使用し、代表時刻を表示します。BCMの強さを数値風速に換算せず、当日観測を予想日に流用しません。
 
 ## BCM早朝の定期実行
 
@@ -95,3 +95,9 @@ node scripts/manual-update-server.mjs
 GitHub-hosted runnerからの通常のSurflineデータ取得はHTTP 403で拒否されました。検証ワークフロー `surfline-connectivity.yml` は手動実行のみで、取得結果を書き込みません。Surflineを維持し、Macの認証済みブラウザを経由して全50地点を取得する方式を採用します。公開サイトのURLは変更せず、取得ボタンからMacの受付へ依頼し、完了後に公開データを再読み込みします。Macで取得受付とCodex・Chromeを稼働させておく必要があります。
 
 公開画面は表示中に60秒ごと、または画面へ戻った時に公開JSONを確認します。取得日時が変わった場合に再描画し、地図の表示位置と検索条件は維持します。これは公開済みデータの同期で、BCM・Surflineの新規取得は開始しません。JSTの日付が変わった場合は日付ボタンも更新します。
+
+## 予報日の風予想
+
+全50地点・7日分の各日12:00 JSTの風向・風速・突風をSurflineから取得します。日平均ではありません。風向角度は吹いてくる方角で、オン／オフ／サイドの区分は原典のdirectionTypeを使用します。単独ページのない地点は既存の同じsurflineUrlの予想を共有し、近隣参照の表記を維持します。
+
+Macの通常ブラウザでSurfline表示用のwind JSONを確認し、`scripts/update-surfline-wind.mjs --input <JSON> --check` で全対象の7日分・日時・単位を検証後に適用します。入力はretrievedAtとspots配列（id、sourceUrl、winds）。winds各要素にsource、forecastAt、speedKph、gustKph、directionDegrees、relative、modelRunAtを指定します。波高・現在風・BCM観測は変更しません。波高だけの更新では、同じ日付の取得済みの風を保持します。

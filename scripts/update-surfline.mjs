@@ -1,3 +1,4 @@
+import {normalizeForecastWind}from'./lib/surfline-wind.mjs';
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath}from'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const args=process.argv.slice(2),i=args.indexOf('--input');if(i<0||!args[i+1])throw Error('Use --input path [--check]');
@@ -13,7 +14,7 @@ for(const row of input.spots){
  if(row.sourceUrl!==point.surflineUrl)throw Error('Source URL must match the configured point');
  if(!Array.isArray(row.forecasts)||row.forecasts.length!==7||new Set(row.forecasts.map(f=>f.date)).size!==7)throw Error('Require seven verified daily forecasts');
  row.forecasts.forEach(checkWave);
- const next=row.forecasts.map(f=>({date:f.date,min:f.min,max:f.max})).sort((a,b)=>a.date.localeCompare(b.date));
+ const next=row.forecasts.map(f=>{const wind=f.wind?normalizeForecastWind(f.wind,f.date,input.retrievedAt):point.forecasts.find(p=>p.date===f.date)?.wind;return {date:f.date,min:f.min,max:f.max,...(wind?{wind}:{})};}).sort((a,b)=>a.date.localeCompare(b.date));
  let current=null;
  if(row.currentForecast){checkWave(row.currentForecast);if(row.currentForecast.date!==day(at))throw Error('Current model must be for today');current={date:row.currentForecast.date,min:row.currentForecast.min,max:row.currentForecast.max};
   const w=row.currentForecast.wind;

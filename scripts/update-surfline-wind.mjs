@@ -10,7 +10,7 @@ if(!Array.isArray(input.spots)||input.spots.length!==targets.length)throw Error(
 for(const row of input.spots){
  const point=targets.find(p=>p.id===row.id);if(!point||seen.has(row.id)||row.sourceUrl!==point.surflineUrl)throw Error('Invalid or duplicate wind forecast target');seen.add(row.id);
  if(!Array.isArray(row.winds)||row.winds.length!==7||new Set(row.winds.map(w=>key(new Date(w.forecastAt)))).size!==7)throw Error('Require seven distinct wind forecast dates');
- for(const w of row.winds){const date=key(new Date(w.forecastAt)),forecast=point.forecasts.find(f=>f.date===date);if(!dates.includes(date)||!forecast)throw Error('Wind date must match an existing daily wave forecast');forecast.wind=normalizeForecastWind(w,date,input.retrievedAt);}
+ point.windForecasts=row.winds.map(w=>{const date=key(new Date(w.forecastAt));if(!dates.includes(date))throw Error('Wind date must be within the seven forecast days');const wind=normalizeForecastWind(w,date,input.retrievedAt),forecast=point.forecasts.find(f=>f.date===date);if(forecast)forecast.wind=wind;return {date,wind};}).sort((a,b)=>a.date.localeCompare(b.date));
  point.windForecastRetrievedAt=input.retrievedAt;updated.push(point.id);
 }
 data.retrievedAt=input.retrievedAt;

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-03T09:16:58.402996+00:00",
+  "retrievedAt": "2026-12-03T09:44:59.365061+00:00",
   "modelRunAt": "2026-11-26T09:00:00+09:00",
   "updateMode": "scheduled-browser",
   "spots": [
@@ -2913,13 +2913,13 @@
       "forecastAutoUpdate": true,
       "observation": {
         "date": "2026-12-03",
-        "updatedAt": "2026-12-03T15:40:00+09:00",
+        "updatedAt": "2026-12-03T18:35:00+09:00",
         "score": 20,
-        "size": "コシsetハラたまにムネ",
+        "size": "コシ～ムネ",
         "wind": {
           "relative": "サイドオフ",
           "strength": "やや強",
-          "direction": "南西",
+          "direction": "南南西",
           "speedMps": null,
           "source": "BCM"
         }

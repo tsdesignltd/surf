@@ -4,8 +4,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const dateKey=d=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
 const fmt=(d,opts)=>new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',...opts}).format(new Date(d));
 let clusters=[],areaFilter='all',levelFilter='all',windFilter='all',spotSort='default',data,day=0,selected='shichirigahama',map,markers=[],dates=[];
-const start=new Date(dateKey(new Date())+'T12:00:00+09:00');
-for(let i=0;i<7;i++)dates.push(dateKey(new Date(start.getTime()+i*864e5)));
+function refreshDates(){const today=dateKey(new Date());if(dates[0]===today)return false;const start=new Date(today+'T12:00:00+09:00');dates=Array.from({length:7},(_,i)=>dateKey(new Date(start.getTime()+i*864e5)));day=0;return true;}
+refreshDates();
 function reading(s,index=day){const date=dates[index];if(index===0&&s.observation?.date===date)return {...s.observation,kind:'observed'};if(index===0&&s.currentForecast?.date===date)return {...s.currentForecast,kind:'forecast',score:null};const f=s.forecasts.find(f=>f.date===date);return f?{...f,kind:'forecast',score:null}: {kind:'missing',score:null};}
 function waveText(r){return r.kind==='observed'?r.size:r.kind==='forecast'?(r.max===0?'フラット':`${r.min}–${r.max} m`):'未取得';}
 function ratio(r){if(r.kind==='forecast')return Math.min(.94,r.max/1.8);if(r.kind==='observed')return /アタマ|頭|オーバー|ダブル/.test(r.size)?.94:/カタ|肩/.test(r.size)?.85:/ムネ|胸/.test(r.size)?.74:/ハラ|腹/.test(r.size)?.62:/コシ|腰/.test(r.size)?.5:/モモ|腿/.test(r.size)?.35:.22;return 0;}
@@ -96,6 +96,20 @@ async function load(){const res=await fetch(`data/surf.json?t=${Date.now()}`,{ca
 $('today-button').addEventListener('click',()=>{day=0;render()});$('days').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(b){day=Number(b.dataset.day);render()}});$('spot-grid').addEventListener('click',e=>{const b=e.target.closest('[data-spot]');if(b)choose(b.dataset.spot,true)});$('fit-map').addEventListener('click',()=>fitMap());$('area-filters').addEventListener('click',e=>{const b=e.target.closest('[data-area]');if(b)filterArea(b.dataset.area)});
 for(const id of ['sources-button','footer-sources'])$(id).addEventListener('click',()=>$('sources-dialog').showModal());$('close-dialog').addEventListener('click',()=>$('sources-dialog').close());$('sources-dialog').addEventListener('click',e=>{if(e.target===$('sources-dialog')){const box=e.target.getBoundingClientRect();if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)e.target.close();}});$('reload-data').addEventListener('click',async()=>{try{await load();render();$('reload-status').textContent='公開データを読み直しました。';}catch(e){$('reload-status').textContent=e.message;}});
 load().then(()=>{initMap();render()}).catch(e=>{$('data-error').hidden=false;$('data-error').textContent=e.message+'。ページを再読み込みしてください。';});
+let publishedRefreshInFlight=false;
+async function refreshPublishedData(){
+ if(!data||document.hidden||publishedRefreshInFlight)return;
+ publishedRefreshInFlight=true;
+ const previous=data.retrievedAt,dateChanged=refreshDates();
+ try{await load();if(data.retrievedAt!==previous||dateChanged)render();}
+ catch{if(dateChanged)render();}
+ finally{publishedRefreshInFlight=false;}
+}
+// Refresh the published snapshot; this does not start a source acquisition.
+setInterval(refreshPublishedData,60000);
+window.addEventListener('focus',refreshPublishedData);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshPublishedData();});
+
 
 const updateButton=$('start-update'),updateStatus=$('update-status');
 let updatePoll,updateRequest;

@@ -98,29 +98,30 @@ for(const id of ['sources-button','footer-sources'])$(id).addEventListener('clic
 load().then(()=>{initMap();render()}).catch(e=>{$('data-error').hidden=false;$('data-error').textContent=e.message+'。ページを再読み込みしてください。';});
 
 const updateButton=$('start-update'),updateStatus=$('update-status');
-let updateBridge,bridgeReady=false,bridgeTimer;
+let updatePoll,updateRequest;
 const updateOrigin='http://127.0.0.1:8766';
 function updateBusy(busy,label='情報取得中…'){updateButton.disabled=busy;updateButton.classList.toggle('is-updating',busy);updateButton.setAttribute('aria-busy',String(busy));updateButton.textContent=busy?label:'情報取得を開始';}
 function showUpdate(message){updateStatus.hidden=false;updateStatus.textContent=message;}
-function connectionTimeout(){clearTimeout(bridgeTimer);bridgeTimer=setTimeout(()=>{updateBusy(false);showUpdate('このMacの取得受付に接続できません。取得受付の起動とブラウザの接続許可を確認して再試行してください。');updateBridge?.remove();updateBridge=null;bridgeReady=false;},45000);}
-function requestUpdate(){updateBridge.contentWindow.postMessage({type:'surf-update-start'},updateOrigin);connectionTimeout();}
-updateButton.addEventListener('click',()=>{
- updateBusy(true,'取得受付に接続中…');showUpdate('全ポイントの取得を開始しています。この画面で進行状況を表示します。');
- if(bridgeReady){requestUpdate();return;}
- updateBridge?.remove();updateBridge=document.createElement('iframe');updateBridge.hidden=true;updateBridge.title='波情報の取得接続';updateBridge.src=updateOrigin+'/bridge';document.body.append(updateBridge);connectionTimeout();
-});
-window.addEventListener('message',event=>{
- if(event.origin!==updateOrigin||event.source!==updateBridge?.contentWindow)return;
- if(event.data?.type==='surf-update-ready'){bridgeReady=true;requestUpdate();return;}
- if(event.data?.type!=='surf-update-status')return;
- const result=event.data;
- if(!['queued','running','complete','failed'].includes(result.status))return;
- clearTimeout(bridgeTimer);
+function displayUpdate(result){
+ clearTimeout(updatePoll);
+ if(!['queued','running','complete','failed'].includes(result.status))throw Error('取得状態を確認できませんでした。');
  const busy=['queued','running'].includes(result.status);
  updateBusy(busy,result.status==='queued'?'取得開始を待機中…':'全ポイントを取得中…');showUpdate(result.message);
- if(busy)connectionTimeout();
+ if(busy)updatePoll=setTimeout(pollUpdate,3000);
  else if(result.status==='complete')load().then(render).catch(()=>showUpdate('公開データを読み込めませんでした。ページを再読み込みしてください。'));
+}
+async function updateFetch(route,options={}){const res=await fetch(updateOrigin+route,{...options,cache:'no-store',signal:AbortSignal.timeout(30000)});const result=await res.json();if(!res.ok&&result.status!=='failed')throw Error('取得受付に接続できませんでした。');return result;}
+async function pollUpdate(){try{displayUpdate(await updateFetch('/status'));}catch{updateBusy(false);showUpdate('取得受付との接続が切れました。取得受付を確認して再試行してください。');}}
+updateButton.addEventListener('click',async()=>{
+ updateBusy(true,'取得受付に接続中…');showUpdate('全ポイントの取得を開始しています。この画面で進行状況を表示します。');
+ // A same-window navigation keeps the full map UI and avoids cross-network embedded requests.
+ if(location.origin!==updateOrigin){location.assign(updateOrigin+'/?update=1');return;}
+ if(updateRequest)return;updateRequest=true;
+ try{const current=await updateFetch('/status');displayUpdate(['queued','running'].includes(current.status)?current:await updateFetch('/start',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'}));}
+ catch{updateBusy(false);showUpdate('取得依頼に失敗しました。取得受付とCodexの起動を確認して再試行してください。');}
+ finally{updateRequest=false;}
 });
+if(location.origin===updateOrigin&&new URLSearchParams(location.search).get('update')==='1'){history.replaceState(null,'',location.pathname+location.hash);queueMicrotask(()=>updateButton.click());}
 
 $('level-filter').addEventListener('change',e=>{levelFilter=e.target.value;render();});
 $('wind-filter').addEventListener('change',e=>{windFilter=e.target.value;render();});

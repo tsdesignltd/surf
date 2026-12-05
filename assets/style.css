@@ -52,3 +52,5 @@
 .update-button.is-updating{display:inline-flex;align-items:center;gap:8px}.update-button.is-updating::before{content:'';display:inline-block;width:15px;height:15px;border:2px solid #ffffff66;border-top-color:#fff;border-radius:50%;animation:surf-spin .8s linear infinite;flex:none}@keyframes surf-spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.update-button.is-updating::before{animation-duration:2s}}
 
 .wind-forecast-time{font-size:12px;color:var(--muted);margin:8px 0 12px;line-height:1.6}
+
+.wind-compare{border-top:1px solid #bdd8ea;padding:16px 0;margin:0 0 16px}.wind-compare h3{font-size:13px;margin:0 0 12px}.wind-compare-row{display:flex;flex-direction:column;gap:5px;margin:12px 0;font-size:12px}.wind-compare-row span,.wind-compare p{color:var(--muted)}.wind-compare p{font-size:11px;line-height:1.8}.wind-compare a{display:inline-block;font-size:12px;text-decoration:underline;text-underline-offset:3px}.spot-search{flex-wrap:wrap}

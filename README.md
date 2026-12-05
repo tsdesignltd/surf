@@ -103,3 +103,15 @@ GitHub-hosted runnerからの通常のSurflineデータ取得はHTTP 403で拒�
 Macの通常ブラウザでSurfline表示用のwind JSONを確認し、`scripts/update-surfline-wind.mjs --input <JSON> --check` で全対象の7日分・日時・単位を検証後に適用します。入力はretrievedAtとspots配列（id、sourceUrl、winds）。winds各要素にsource、forecastAt、speedKph、gustKph、directionDegrees、relative、modelRunAtを指定します。波高・現在風・BCM観測は変更しません。波高だけの更新では、同じ日付の取得済みの風を保持します。
 
 風予想は各地点の `windForecasts` に日付・windを7日分保持します。波高予想と日付範囲がずれても風を保持し、選択日の9時の風を地図・検索・詳細で参照します。波高未取得は波高未取得のままで、当日のBCM観測は引き続き優先します。
+
+## Windyの風予報と地図判定
+
+風予報元をWindy（ECMWF）／Surflineから選択できます。初期値はWindy。予報日の地図マーカー、風向きによる絞り込み・並び替え、詳細の風表示に選択した情報を使用します。当日のBCM現地観測は引き続き最優先。同日・同時刻のWindyとSurflineを詳細で比較でき、選択元が未取得のときはもう一方を使い、使用元を明記します。波高は引き続きSurflineです。
+
+Windyの方向は北0度・東90度の「吹いてくる方角」。`coastFacingDegrees`は海岸地図から設定した海向きの代表方位（概算）で、WindyやBCMが提供した値ではありません。湾・岬・堤防周辺は局所差があります。代表方位との差が45度以内をオンショア、135度以上をオフショア、間をサイドとする独自判定です。元の風速が0.5m/s未満なら無風。計算結果と原典の風向・風速を分離して保存します。方位未設定の新地点は判定せず、取得ヘルパーが拒否します。
+
+取得対象は `forecastAutoUpdate:true` の全地点。Macの通常ブラウザで `https://www.windy.com/{lat}/{lon}?wind,{lat},{lon},11` を開きます。緯度経度には小数点を含めます。地点予報表と座標（DMS）、Asia/Tokyoが表示されるまで待ち、表の「データ元」からECMWFを選択。モデル名が反映されたことを確認して「15日間の予報」で期間を展開します。2026-12-05に確認した画面では最初の7日分が読めました。Premium案内・ぼかしのかかった列や繰り返しのダミー値は取得禁止。閲覧できない日付がある場合はその回の取り込みを見送り、同日既存値を維持して取得不能を報告します。購読やアクセス制限の回避をしません。
+
+各地点を独立確認し、実際の日付見出し（colspanが日ごとに異なる）と時刻行を対応させ、09:00の風・突風・風向きだけを取得します。風速単位ktを確認し、風向きは予報表の矢印のrotate角度（北から吹く風0度、南180度）を保存。表のモデル・日付・座標が切り替わったことを毎回確認し、前地点の表示を流用しません。1kt＝1.852km/h、m/s表示は小数1桁。モデル初期時刻は画面で確認できなければnullにし、取得日時で置き換えません。
+
+入力形式は `{retrievedAt:実取得ISO,spots:[{id,sourceUrl:"https://www.windy.com/緯度小数5桁/経度小数5桁",winds:[{source:"Windy",model:"ECMWF",forecastAt:対象日の09:00JSTのISO,speedKt:表示値,gustKt:表示値,directionDegrees:矢印角度}×7]}]}`。`node scripts/update-windy-wind.mjs --input <JSON> --check` が成功した同一入力のみ、`--check`を外して適用します。`windyForecasts`に独立保存し、BCM観測・Surflineの波高／風・海岸方位は変更しません。定時更新と手動の全対象更新の両方でSurfline風の後に実行し、全処理後にcommit/push・Pagesのデータ一致を確認します。定時実行の時刻は変更しません。
